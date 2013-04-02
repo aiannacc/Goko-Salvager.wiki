@@ -1,0 +1,1 @@
+Welcome to the Goko-Live-Log-Viewer wiki!
