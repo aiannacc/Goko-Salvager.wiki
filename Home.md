@@ -1,5 +1,7 @@
 Welcome to the Goko-Live-Log-Viewer wiki!
 
+[nutki's page](https://github.com/nutki/Goko-Live-Log-Viewer)
+
 ### Branch Descriptions
 - **master** - nutki's latest files, plus what's needed to make it a Chrome extension (manifest.json, and some images for fun)
 - **new-feature** - nutki's latest files, plus features I'm working on that haven't been merged to his project yet. I submit pull requests from this branch.
