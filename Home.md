@@ -15,3 +15,4 @@ Features I'm working on that aren't in nutki's script yet, but are available thr
 - The player list in the lobby will display each player's Pro rating instead of Casual rating, and 0 if they do not have a Pro rating.
 - Players can set a default name for games they create by changing the value of `defaultTableName`. (For now you'll need to set the value in the code and reload the extension before you visit the Dominion Online site, but the configuration will be improved in a future version)
 - Players can set a default number of players for games they create by changing the value of `defaultNumberOfPlayers`. (For now you'll need to set the value in the code and reload the extension before you visit the Dominion Online site, but the configuration will be improved in a future version)
+- `chrome-new` now features an options page. For now, only default table settings can be set there, but more options will come.
