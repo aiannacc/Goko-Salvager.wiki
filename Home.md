@@ -13,5 +13,5 @@ To install for Chrome, follow the instructions on my [chrome branch](https://git
 ### New Features
 Features I'm working on that aren't in nutki's script yet, but are available through my branches [firefox-new](https://github.com/michaeljb/Goko-Live-Log-Viewer/tree/firefox-new) and [chrome-new](https://github.com/michaeljb/Goko-Live-Log-Viewer/tree/chrome-new).
 - The player list in the lobby will display each player's Pro rating instead of Casual rating, and 0 if they do not have a Pro rating.
-- Players can set a default name for games they create by changing the value of `defaultTableName`.
-- Players can set a default number of players for games they create by changing the value of `defaultNumberOfPlayers`.
+- Players can set a default name for games they create by changing the value of `defaultTableName`. (For now you'll need to set the value in the code and reload the extension before you visit the Dominion Online site, but the configuration will be improved in a future version)
+- Players can set a default number of players for games they create by changing the value of `defaultNumberOfPlayers`. (For now you'll need to set the value in the code and reload the extension before you visit the Dominion Online site, but the configuration will be improved in a future version)
