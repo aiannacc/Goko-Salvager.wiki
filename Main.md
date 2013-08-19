@@ -6,7 +6,7 @@ Get it:
 * [Safari](http://goo.gl/1SJmbB)
 
 Features ([Descriptions](./Features)):
-* [Log Viewer](./Log-Viewer)
+* [Log Viewer](./Features#log-viewer)
 * [Kingdom Generator](./Kingdom-Generator)
 * [Automatch](./Automatch)
 * Lobby Enhancements
