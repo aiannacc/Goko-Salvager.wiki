@@ -1,6 +1,9 @@
 This is the github page for Salvager, a browser extension for Goko Online Dominion.
 
-Download
+Get it:
+* [Chrome](https://chrome.google.com/webstore/detail/goko-dominion-salvager/kaignighoceeemhinbbophdeogpnedjn)
+* [Firefox](https://addons.mozilla.org/en-US/firefox/addon/goko-salvager/)
+* [Safari](http://goo.gl/1SJmbB)
 
 Features:
 * Log Viewer
