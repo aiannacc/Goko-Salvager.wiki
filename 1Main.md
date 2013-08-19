@@ -5,7 +5,7 @@ This is the github page for Salvager, a browser extension for Goko Online Domini
 * for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/goko-salvager/)
 * for [Safari](http://goo.gl/1SJmbB)
 
-**Features:**
+**[Features:](./Features)**
 * In-Game:
   * [VP Counter](./Features#victory-point-counter)
   * [Log Viewer](./Features#log-viewer)
