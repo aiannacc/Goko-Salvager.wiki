@@ -1,4 +1,4 @@
-## In-Game Features:
+## In-Game Features
 
 ### Log Viewer
 Adds a colored and scrollable log to the right of the play area.
@@ -41,8 +41,7 @@ Show highest rated players at the top of the player list. Will sort by whichever
 Add player names to a list to ignore them (there are not visible in the player list, and will be auto-kicked from your games) and games they create (hidden from you).
 
 
-
 ## Offline Features
 
-### Log Prettifier:
+### Log Prettifier
 using dom.retrobox.eu (does not need the extension really, but the log link at the game end is patched if you use it).
