@@ -16,7 +16,7 @@ Arranges your duplicate cards into stacks. Goko ordinarily does this only when y
 ## Lobby Features
 
 ### Automatch
-Helps players in different lobbies find each other. Specify your match criteria and Automatch will look for a compatible opponent among the other extension users. (More information)[#]
+Helps players in different lobbies find each other. Specify your match criteria and Automatch will look for a compatible opponent among the other extension users. [More information](./Automatch)
 
 ### Autokick
 Use a game title like "3500+" or "4k+" to specify your rating threshold. Lower-rated player will be automatically kicked.
@@ -28,7 +28,7 @@ Lets you upload a custom image for your avatar (visible only to other extension 
 Saves your table name, rating system, and Colony/Shelters options.
 
 ### Kingdom generator
-Each time the game randomizes a kingdom for casual or unrated game, a popup shows. Where you can define a custom kingdom. It can be as simple as one expansion kingdom (for example 'Dark Ages') or more complex (for example: 'Moat, 3 Attack, All' - a Moat and at least 3 attack cards). (Full instructions)[Kingdom-Generator].
+Each time the game randomizes a kingdom for casual or unrated game, a popup shows. Where you can define a custom kingdom. It can be as simple as one expansion kingdom (for example 'Dark Ages') or more complex (for example: 'Moat, 3 Attack, All' - a Moat and at least 3 attack cards). [Full instructions](Kingdom-Generator)
 
 ### Pro ratings
 Displays players' "pro" ratings instead of the default "casual" ratings.
@@ -36,10 +36,8 @@ Displays players' "pro" ratings instead of the default "casual" ratings.
 ### Sorted Player List
 Show highest rated players at the top of the player list. Will sort by whichever rating is displayed (casual by default, pro if using the feature above).
 
-
 ### Black List
-Add player names to a list to ignore them (there are not visible in the player list, and will be auto-kicked from your games) and games they create (hidden from you).
-
+Ignore annoying players by adding them to this list. Hides their avatars, chat, and games and auto-kicks them from your games.
 
 ## Offline Features
 
