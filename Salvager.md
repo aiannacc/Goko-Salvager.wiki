@@ -4,8 +4,12 @@ Download
 
 Features:
 * Log Viewer
+* Kingdom Generator
 * Automatch
 * Lobby Enhancements
-  * Display pro Ratings
-  * Sort players by Rating
+  * Pro Ratings
+  * Player Sorting
   * Blacklist
+  * Auto-kick
+  * Table Save
+  * Custom Avatars
