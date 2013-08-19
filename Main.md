@@ -5,10 +5,10 @@ Get it:
 * [Firefox](https://addons.mozilla.org/en-US/firefox/addon/goko-salvager/)
 * [Safari](http://goo.gl/1SJmbB)
 
-Features:
-* Log Viewer
-* Kingdom Generator
-* Automatch
+Features ([Descriptions](./Features)):
+* [Log Viewer](./Log-Viewer)
+* [Kingdom Generator](./Kingdom-Generator)
+* [Automatch](./Automatch)
 * Lobby Enhancements
   * Pro Ratings
   * Player Sorting
