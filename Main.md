@@ -5,7 +5,7 @@ Get it:
 * [Firefox](https://addons.mozilla.org/en-US/firefox/addon/goko-salvager/)
 * [Safari](http://goo.gl/1SJmbB)
 
-Features ([Descriptions](./Features)):
+[Features](./Features)):
 * [Log Viewer](./Features#log-viewer)
 * [Kingdom Generator](./Kingdom-Generator)
 * [Automatch](./Automatch)
