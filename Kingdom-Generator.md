@@ -1,22 +1,20 @@
-Dominion Online
+From the [description on nutki's server](http://dom.retrobox.eu/kingdomgenerator.html)
 
-Multi purpose extension
+When using the extension each time the game tries to pick a random kingdom set (in unranked and casual modes) a popup appears. You can use it to modify the method used to generate the kingdom. While the user interface is minimal, it allows for quite powerful customization. Of course you are still limited to the cards you purchased.
 
-Kingdom generator
+First some examples:
+* **All** - use all the cards
+* **Cellar, Market, Militia, Mine, Moat, Remodel, Smithy, Village, Woodcutter, Workshop** - any specific kingdom
+* **Dark Ages** - use only Dark Ages cards
+* **Dark Ages + Base Set** - use only Dark Ages and base Dominion cards
+* **2 * Dark Ages + Base Set** - as above, but cards from Dark Ages are twice as more likely to be chosen
+* **6 Seaside, 4 Base Set** - 6 cards from Seaside, others from the base set
+* **All / Alchemy** - all but Alchemy cards
+* **Moat, 3 Attack, All** - include Moat and at least 3 attack cards
+* **Moat, 3 Attack, All / Attack** - include Moat and exactly 3 attack cards
+* **3 (Seaside + Intrigue) * Victory, Seaside + Intrigue** - only Seaside and Intrigue, at least 3 victory cards
 
-When using the extension each time the game tries to pick a random kingdom set (in unranked and casual modes) a popup appears. You can use it to modify the method used to generate the kingdom. While the user interface is minimal, it allows for quite powerful customization. Of course you are still limited to the cards you purchased. First some examples:
-
-All - use all the cards
-Cellar, Market, Militia, Mine, Moat, Remodel, Smithy, Village, Woodcutter, Workshop - any specific kingdom
-Dark Ages - use only Dark Ages cards
-Dark Ages + Base Set - use only Dark Ages and base Dominion cards
-2 * Dark Ages + Base Set - as above, but cards from Dark Ages are twice as more likely to be chosen
-6 Seaside, 4 Base Set - 6 cards from Seaside, others from the base set
-All / Alchemy - all but Alchemy cards
-Moat, 3 Attack, All - include Moat and at least 3 attack cards
-Moat, 3 Attack, All / Attack - include Moat and exactly 3 attack cards
-3 (Seaside + Intrigue) * Victory, Seaside + Intrigue - only Seaside and Intrigue, at least 3 victory cards
-How this really works
+### How this really works
 
 The expression given to the generator must define 10 sets (11 if Young Witch can be selected) of cards separated by commas. The simplest set specification is All, use all the cards available. So the full kingdom may look like this:
 All, All, All, All, All, All, All, All, All, All, All
