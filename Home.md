@@ -1,3 +1,5 @@
+# Salvager
+
 This is the github page for Salvager, a browser extension for Goko Online Dominion.
 
 **Get it:**
@@ -20,4 +22,4 @@ This is the github page for Salvager, a browser extension for Goko Online Domini
   * [Custom Avatars](./Features#custom-avatars)
 
 **Bug Reports and Feature Requests:**
-Please [create a github Issue](https://github.com/aiannacc/Goko-Salvager/issues) for us. We watch the forums for bug reports too, but we're a lot less likely to forget about the stuff that's on github.
+Please submit by [creating a github Issue](https://github.com/aiannacc/Goko-Salvager/issues). We watch the dominionstrategy.com forums for bug reports too, but we're a lot less likely to forget about the stuff that's on github.
