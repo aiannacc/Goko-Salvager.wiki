@@ -1,16 +1,16 @@
 ## Why Automatch?
 
-Goko Online Dominion is implemented with 60 different lobbies. Players in one lobby cannot see games or players in other lobbies. To make matters worse, every lobby is capped at 50 players and those who are in active games count towards that cap. So Goko's 200-300 users are typically divided between 4-6 lobbies, all of which are too full to join/switch to, and each of which has only a few people who are actively looking for games.
+Goko Online Dominion is implemented with 60 different lobbies. Players in one lobby cannot see games or players in other lobbies. To make matters worse, every lobby is capped at 50 players and those who are in active games count towards that cap. So Goko's 200-300 users are typically divided between 4-6 lobbies, each of which is "full" but has only a few people who are actively looking for games.
 
-This makes finding a game a _very_ frustrating experience. Even when there are a dozen other players looking for games, they can't find one another quickly. Automatch addresses this problem by using a third-party server to match compatible players without regard to what lobby they're in.
+This can make finding a game a _very_ frustrating experience. Automatch addresses this frustration by using a third-party server to match compatible players without regard to what lobby they're in.
 
 ## How it works
 
-Rather than looking for a match within the Goko lobby system, users tell a third-party server what type of game and opponent they are looking for. When two or more players submit compatible requests, the server notifies them of the match. If the players accept the match, they are automatically taken to the same lobby and seated at a new table.
+Rather than looking for a match within the Goko lobby system, users tell the (non-Goko) Automatch server what type of game and opponent they are looking for. When two or more players submit compatible requests, the server notifies them of the match. If the players accept the match, they are automatically taken to the same lobby and seated at a new table.
 
 ## How to use it
 
-### Submitting an automatch request
+### 1. Submit an automatch request
 
 **Option 1: Use the Automatch dialog**
 
@@ -28,13 +28,13 @@ When you create or edit a table, check the "Use Automatch" box at the top left:
 
 Goko will create your table as normal, but Automatch will simultaneously submit a request for the same type of game as the one you've created. So if you had created the game shown in the screenshot above, then Automatch would submit a request for a casual-mode game with one opponent whose rating is at least 4000. If you're using casual- or unrated-mode, then the Automatch game will also have the same kingdom and shelters/colony settings as the game you created.
 
-### While you're waiting
+### 2. Wait for a match
 
 Regardless of how you've submitted your Automatch request, you're now free to use Goko as usual. You can switch lobbies, create and join games, or leave the tab. When Automatch finds a match for you, it will let you know by playing the "your turn" sound and displaying a popup.
 
 If you happen to find a game on your own before Automatch does, no problem. Your automatch request will be automatically canceled as soon as you start your game.
 
-### When a match is found
+### 3. Accept or Reject the match
 
 Automatch will display a popup with information about your opponent(s) and the proposed game:
 
@@ -42,7 +42,7 @@ Automatch will display a popup with information about your opponent(s) and the p
 
 If you accept the game, you'll both be taken to Outpost and your game will be created for you. The host then clicks "Play" like normal and the game starts.
 
-## Other Info
+### Other Info
 
 ** Server Status**
 
