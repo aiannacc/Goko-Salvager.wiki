@@ -10,6 +10,8 @@ Rather than looking for a match within the Goko lobby system, users tell the (no
 
 ## How to use it
 
+Automatch is part of Salvager, tthe browser extension for Goko Online Dominion. You'll need to install version 2.2 or later to use Automatch.
+
 ### 1. Submit an automatch request
 
 **Option 1: Use the Automatch dialog**
