@@ -1,3 +1,5 @@
+[i]Note: this page is a work in progress[/i]
+
 ## Why Automatch?
 
 Goko Online Dominion is implemented with 60 different meeting rooms (or "lobbies"). Players in one lobby cannot see games or players in other lobbies. To make matters worse, changing lobbies is a slow and JS-intensive process and players are prohibited from joining lobbies with more than 50 players.
