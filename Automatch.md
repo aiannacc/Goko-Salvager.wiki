@@ -14,9 +14,11 @@ Rather than looking for a match within the Goko lobby system, users tell the (no
 
 **Option 1: Use the Automatch dialog**
 
+!["Automatch: Idle" button](http://i.imgur.com/rKc4m2E.png)
+
 Click the "[Automatch: Idle](Automatch#server-status)" button that appears to the right of the "Create Game" button in the lobby. You'll be presented with this dialog:
 
-[automatch-screenshot.png here]
+![automatch-screenshot.png](http://i.imgur.com/vqqljDD.png)
 
 You can specify a number of players, a number of expansion sets, your opponents' rating range, and the rating system for the game. In the screenshot, the player is looking for a pro-mode game with one opponent whose rating is no more than 1000 points away from his own. Any number of card expansion sets is acceptable to him. Note that if you request a game with more expansion sets than you own, then Automatch will have to find you a opponent who owns those sets, which can take longer.
 
@@ -24,7 +26,7 @@ You can specify a number of players, a number of expansion sets, your opponents'
 
 When you create or edit a table, check the "Use Automatch" box at the top left:
 
-[automatch-screenshot.png here]
+![Automatch button in Create/Edit table dialog](http://i.imgur.com/2uEKmob.png)
 
 Goko will create your table as normal, but Automatch will simultaneously submit a request for the same type of game as the one you've created. So if you had created the game shown in the screenshot above, then Automatch would submit a request for a casual-mode game with one opponent whose rating is at least 4000. If you're using casual- or unrated-mode, then the Automatch game will also have the same kingdom and shelters/colony settings as the game you created.
 
@@ -36,11 +38,7 @@ If you happen to find a game on your own before Automatch does, no problem. Your
 
 ### 3. Accept or Reject the match
 
-Automatch will display a popup with information about your opponent(s) and the proposed game:
-
-[automatch-offer-dialog.png here]
-
-If you accept the game, you'll both be taken to Outpost and your game will be created for you. The host then clicks "Play" like normal and the game starts.
+Automatch will display a popup with information about your opponent(s) and the proposed game. If you accept the game, you'll both be taken to Outpost and your game will be created for you. The host then clicks "Play" like normal and the game starts.
 
 ### Other Info
 
