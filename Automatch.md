@@ -44,8 +44,8 @@ If it turns into a red "Automatch: Disconnected", you've lost contact with the A
 
 ### Known Limitations
 
-[b]One seek per user[/b]
+**One seek per user**
 The server can only handle one automatch request at a time. You can't submit a request for a pro game and then submit a second one for a casual game. If you do, the first request will be canceled. We have no particular plans to change this limitation. Instead, we plan to implement more sophisticated automatch request criteria (e.g. a single request for either a pro-mode or a casual-mode game).
 
-[b]Multiple login[/b]
+**Multiple login**
 Automatch gets very confused when a player logs in from multiple tabs. This is being addressed in [link to issue here]. For now, it's best to either only log in to one Goko tab if you plan to use automatch, or else make sure that you only submit your automatch requests from the tab you most recently opened.
