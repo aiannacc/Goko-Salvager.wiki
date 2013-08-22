@@ -12,7 +12,7 @@ Rather than looking for a match within the Goko lobby system, users tell a third
 
 ### Option 1: Submit a detailed Automatch request
 
-Click the "[Automatch: Idle](server-status)" button that appears to the right of the "Create Game" button in the lobby. You'll be presented with this dialog:
+Click the "[Automatch: Idle](#server-status)" button that appears to the right of the "Create Game" button in the lobby. You'll be presented with this dialog:
 
 [automatch-screenshot.png here]
 
