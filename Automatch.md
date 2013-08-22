@@ -20,7 +20,7 @@ Click the "[Automatch: Idle](server-status)" button that appears to the right of
 
 You can specify a number of players, a number of expansion sets, your opponents' rating range, and the rating system for the game. In the screenshot, the player is looking for a pro-mode game with one opponent whose rating is no more than 1000 points away from his own. Any number of card expansion sets is acceptable to him. Note that if you request a game with more expansion sets than you own, then Automatch will have to find you a opponent who owns those sets, which can take longer.
 
-### Option 2: Let "Auto-Automatch" submit a request for you
+### Option 2: Let Automatch guess what you want
 
 When you create a table, check the "Use Automatch" box at the top left:
 
@@ -30,11 +30,19 @@ Goko will create your table as normal, but Automatch will simultaneously submit 
 
 ### While you're waiting
 
-Regardless of how you've submitted your
+Regardless of how you've submitted your Automatch request, you're now free to use Goko as usual. You can switch lobbies, create and join games, or leave the tab. When Automatch finds a match for you, it will let you know by playing the "your turn" sound and displaying a popup with information about your opponent and the game:
 
+[automatch-offer-dialog.png here]
 
- you've submitted your automatch request, you're free to leave the browser tab, switch lobbies, or even create/join a game the regular way. If you happen to start a game before Automatch finds you an opponent, Automatch will just remove your reque
+If you accept the game, you'll both be taken to Outpost and your game will be created for you. The host then clicks "Play" like normal and the game starts.
 
+If you happen to find a game on your own before Automatch does, that's no problem. Your automatch request will be automatically removed as soon as you start your game.
+
+### Server Status
+
+The server reports its status in the Automatch button next to "Create Game" in the lobby menu. It will initially be grayed out "Automatch: Connecting", then a while "Automatch: Idle" when it connects, at which point you're good to go. It turns into a green "Automatch: Seeking" to let you know when it's looking for a match.
+
+If it turns into a red "Automatch: Disconnected", you've lost contact with the Automatch server. It'll try to reconnect automatically, but sometimes the server is just down. It's running from my apartment over cable internet, so we're all at Time Warner's mercy.
 
 ### Known Limitations
 
@@ -43,5 +51,3 @@ The server can only handle one automatch request at a time. You can't submit a r
 
 [b]Multiple login[/b]
 Automatch gets very confused when a player logs in from multiple tabs. This is being addressed in [link to issue here]. For now, it's best to either only log in to one Goko tab if you plan to use automatch, or else make sure that you only submit your automatch requests from the tab you most recently opened.
-
-### Server Status
