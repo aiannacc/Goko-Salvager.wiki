@@ -1,6 +1,6 @@
 ## Why Automatch?
 
-Goko Online Dominion is implemented with 60 different lobbies. Players in one lobby cannot see games or players in other lobbies. To make matters worse, every lobby is capped at 50 players and those who are in active games count towards that cap. So Goko's 200-300 users are typically divided between 4-6 lobbies, each of which is "full" but has only a few people who are actively looking for games.
+Goko Online Dominion is implemented with dozens of different lobbies. Players in one lobby cannot see games or players in other lobbies. To make matters worse, every lobby is capped at 50 players and those who are in active games count towards that cap. So Goko's 200-300 users are typically divided between 4-6 lobbies, each of which is "full" but has only a few people who are actively looking for games. The dozen or so players who are actively looking for a game often simply can't find one another.
 
 This can make finding a game a _very_ frustrating experience. Automatch addresses this frustration by using a third-party server to match compatible players without regard to what lobby they're in.
 
