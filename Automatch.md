@@ -1,12 +1,12 @@
 ## Why Automatch?
 
-Goko Online Dominion is implemented with 60 different meeting rooms (or "lobbies"). Players in one lobby cannot see games or players in other lobbies. To make matters worse, changing lobbies is a slow and JS-intensive process and players are prohibited from joining lobbies with more than 50 players.
+Goko Online Dominion is implemented with 60 different lobbies. Players in one lobby cannot see games or players in other lobbies. To make matters worse, every lobby is capped at 50 players and those who are in active games count towards that cap. So Goko's 200-300 users are typically divided between 4-6 lobbies, all of which are too full to join/switch to, and each of which has only a few people who are actively looking for games.
 
-All of this can make it very frustrating to find a game on Goko. Typically 10 or more of the 200-300 online users are actively looking for a match at any given moment, but they are often in different lobbies and cannot find each other easily. Automatch is an attempt to address this problem.
+This makes finding a game a _very_ frustrating experience. Even when there are a dozen other players looking for games, they can't find one another quickly. Automatch addresses this problem by using a third-party server to match compatible players without regard to what lobby they're in.
 
 ## How it works
 
-Rather than looking for a match within the Goko lobby system, users tell a third-party server what type of game and opponent they are looking for. When two or more compatible players are found, the server notifies them. If the players accept the game, they are automatically brought to the same lobby and seated at a new table.
+Rather than looking for a match within the Goko lobby system, users tell a third-party server what type of game and opponent they are looking for. When two or more players submit compatible requests, the server notifies them of the match. If the players accept the match, they are automatically taken to the same lobby and seated at a new table.
 
 ## How to use it
 
@@ -48,7 +48,7 @@ If you accept the game, you'll both be taken to Outpost and your game will be cr
 
 The server reports its status in the Automatch button next to "Create Game" in the lobby menu. It will initially be grayed out "Automatch: Connecting", then a while "Automatch: Idle" when it connects, at which point you're good to go. It turns into a green "Automatch: Seeking" to let you know when it's looking for a match.
 
-If it turns into a red "Automatch: Disconnected", you've lost contact with the Automatch server. It'll try to reconnect automatically, but sometimes the server is just down. It's running from my apartment over cable internet, so we're all at Time Warner's mercy.
+If it turns into a red "Automatch: Disconnected", you've lost contact with the Automatch server. If you've simply suffered a brief loss of internet server, just wait a few moments for the automatic reconnection. If it fails to reconnect, then it's possible that the Automatch server is down. You can check its status [here](http://gokologs.drunkensailor.org/static/automatch_testserver.html), as well as see a list of the currently-connected Automatch-capable users and Automatch requests.
 
 **Known Limitations**
 
