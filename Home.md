@@ -5,7 +5,7 @@ This is the github page for Salvager, a browser extension for Goko Online Domini
 **Get it:**
 * for [Chrome](https://chrome.google.com/webstore/detail/goko-dominion-salvager/kaignighoceeemhinbbophdeogpnedjn)
 * for [Firefox](https://www.andrewiannaccone.com:8888/v2.3.2/gokosalvager.xpi)
-* for [Safari](https://www.andrewiannaccone.com:8888/v2.3.2/gokosalvager.safariextz)
+* for [Safari](https://www.andrewiannaccone.com:8888/v2.3.2/gokosalvager.safariextz) (right click and Save As; then Search online for how to install Safari Extensions manually)
 
 **[Features:](wiki/Features)**
 * In-Game:
