@@ -79,6 +79,8 @@ The existing code may seem to follow some quirky and half-implemented convention
 
 ### Branch Management
 
+To avoid duplicating work or stepping on toes, please keep an eye on the [open issues](https://github.com/aiannacc/Goko-Salvager/issues?milestone=none&state=closed) and the [branches](https://github.com/aiannacc/Goko-Salvager/branches) under active development.
+
 We're pretty much following the [Feature Branch
 Workflow](https://www.atlassian.com/git/workflows#!workflow-feature-branch) model. Among other things, this means that the master branch should always be a working, deployable version.  In brief:
 
