@@ -26,12 +26,12 @@ For code that's unlikely to have cross-browser incompatibilities, git and rake m
 
 ### Rake Tasks
 
-To produce packaged extension files for Chrome (.crx), Firefox (.xpi), and Safari (.safariextz), you'll need some additional tools:
+There are rake build tasks for each browser, plus cleaning and deployment tasks (run `rake -T` for a full list).  The default task (run `rake`) attempts to builds packaged versions for Chrome (.crx), Firefox (.xpi), and Safari (.safariextz).
+
+You'll need some additional tools:
 * For Chrome: zip
 * For Firefox: [Mozilla Add-On SDK](https://developer.mozilla.org/en-US/Add-ons/SDK)
 * For Safari: [Safari Developer license](https://developer.apple.com/devcenter/safari/index.action), [tweaked version of xar](https://github.com/mackyle/xar)
-
-There are rake build tasks for each browser (e.g. `rake firefox:build`), as well as cleaning and deployment tasks (run `rake -T` for a full list).  The default task (run just `rake`) attempts to builds packaged versions of the extension for all three browsers.
 
 ### Deployment
 
