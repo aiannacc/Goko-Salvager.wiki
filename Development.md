@@ -16,7 +16,7 @@ This will download the extension source code and build it into an "unpacked" Chr
 4. Select the directory: `Goko-Salvager/build/chrome`
 5. Disable any other versions of Salvager
 
-When you next load playdominion.com, you'll be running your own version of the extension.  You can change the source files, run `rake chrome:build` again, and reload the extension to immediately see your changes.
+When you next load playdominion.com, you'll be running your own version of the extension.  You can change the source files, run `rake chrome:build`, and reload the extension and playdominion.com again to see your changes.
 
 The main source files are in the `src/ext` directory, and those are probably the only files you'll need to edit.  There are also support files are in `src/dev`, third-party libraries are in the `src/lib`, and browser-specific extension setup files in `src/config`.  The build configuration is in `config.rb`, including the version number and the list of JS files to use.
 
