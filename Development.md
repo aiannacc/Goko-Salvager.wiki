@@ -5,13 +5,19 @@ The minimum you'll need is an environment with [rake](http://rake.rubyforge.org/
 To produce packaged extension files for Chrome (.crx), Firefox (.xpi), and Safari (.safariextz), you'll need additional tools.
 * For Chrome: zip
 * For Firefox: [Mozilla Add-Ons SDK](https://developer.mozilla.org/en-US/Add-ons/SDK)
-* For Safari: [Safari Developer license](https://developer.apple.com/devcenter/safari/index.action), xar (see link in tasks/safari.rake)
+* For Safari: [Safari Developer license](https://developer.apple.com/devcenter/safari/index.action), [tweaked version of xar](https://github.com/mackyle/xar)
 
-## Build Tasks
+### Rake Build Tasks
 
 The main extension files are stored in the src/ext directory.  Support files are in src/dev, and required third-party libraries are in the src/lib.  Each browser has a set of configuration files that are stored in src/config.
 
-The default rake task (run as just "rake") will attempt to build packaged extension files for all three browsers.  You can also do just "rake chrome:build" or similar for Firefox and Safari.
+The default rake task (run as just "rake") will attempt to build packaged extension files for all three browsers.  You can also do just `rake chrome:build` or similar for Firefox and Safari (run "rake -T" for a full list).  The `config.rb` file contains information that gets inserted into the browser manifest files during build (version number, css files to include, etc.).
+
+### Deployment
+
+[aiannacc](https://github.com/aiannacc) handles deployment through the Chrome store and on [gokosalvager.com](https://gokosalvager.com:8888/index.html).  He'll probably be happy to redeploy with whatever changes you make, but you're also welcome to fork and distribute elsewhere.
+
+Version and deployment server can be changed in `config.rb`.  The `deploy` task generates the new version, uploads it to the server, and updates the files that point to the latest version.  Firefox and Safari use these files to check for updates.  Note that auto-updating is off by default in Safari.
 
 ## Extension Modules:
 
@@ -57,8 +63,20 @@ So the Avatars module waits to run until Goko has instantiated its JS objects: `
 
 Giving up asynchronous loading gives Salvager a small perfomance hit, but ensures that the modifications in the Avatars module are indifferent to the order and speed at which the Goko Javascript instantiates its objects.  Since Salvager doesn't perform any cpu-intensive or high-latency tasks, you'll probably never notice the hit.
 
-# Style
+## Style
 
 Please try to more or less adhere to [jslint](http://www.jslint.com/) standards and include a `use strict;` line.  When you do deviate, please add a ``/*jslint ...`` line and make sure your code passes jslist checking.  Most major text editors and IDEs have plugins for this purpose.
 
 The existing modules follow some quirky and half-implemented conventions, like building the DOM dynamically with jQuery instead of blocks of HTML and using angularJS here and there.  There's no need to conform to these conventions as long as your code is readable to others.
+
+## Branch Management:
+
+We're pretty much trying to adhere to the [Feature Branch
+Workflow](https://www.atlassian.com/git/workflows#!workflow-feature-branch) model. Among other things, this means that the master branch should always be a working, deployable version.
+
+In brief:
+
+1. Create a new branch from master
+2. Make and test your changes locally
+3. Create a pull request that merges your branch into master
+4. Ask another collaborator to verify your changes and handle the pull request
