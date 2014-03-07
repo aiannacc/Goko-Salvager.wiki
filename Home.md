@@ -13,6 +13,7 @@ This is the github page for Salvager, a browser extension for Goko Online Domini
   * [Log Viewer](wiki/Features#log-viewer)
 * Lobby Enhancements:
   * [Automatch](wiki/Automatch)
+  * [Quick Game](wiki/Quick-Game)
   * [Kingdom Generator](wiki/Kingdom-Generator)
   * [Pro Ratings](wiki/Features#pro-ratings)
   * [Player Sorting](wiki/Features#sorted-player-list)
