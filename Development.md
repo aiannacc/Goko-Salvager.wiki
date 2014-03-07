@@ -2,23 +2,27 @@ This page has technical instructions for building the extension and making chang
 
 ## Getting Started
 
-The minimum you need is an environment with [git](https://help.github.com/articles/set-up-git) and [rake](http://rake.rubyforge.org/).  That's enough to build and test an "unpacked" version of the extension in Chrome.  Like so:
-
-1. Download the source files (or `git clone` this repository)
-2. Run `rake chrome:build` from the source files' directory
-
-This will assemble the extension files into the `build/chrome` directory.  To install it:
+The must-have tools are [git](https://help.github.com/articles/set-up-git) and [rake](http://rake.rubyforge.org/).  Install them and run the following commands:
+```
+git clone http://github.com/aiannacc/Goko-Salvager
+cd Goko-Salvager/
+rake chrome:build
+```
+This will download the extension source code and build it into an "unpacked" Chrome extension.  To use it:
 
 1. Open Chrome's [Extensions page](chrome://extensions/)
 2. Enable "Developer Mode"
 3. Click "Load unpacked extension..."
-4. Select the build/chrome directory.
+4. Select the directory: `Goko-Salvager/build/chrome`
+5. Disable any other versions of Salvager
 
-The main extension source files are in the `src/ext` directory.  Support files are in `src/dev`, and required third-party libraries are in the `src/lib`.  Each browser has a set of configuration files that are stored in `src/config`.  The build configuration is in `config.rb`, including the version number and the list of JS files to use.
+When you next load playdominion.com, you'll be running your own version of the extension.  You can change the source files, run `rake chrome:build` again, and reload the extension to immediately see your changes.
+
+The main source files are in the `src/ext` directory, and those are probably the only files you'll need to edit.  There are also support files are in `src/dev`, third-party libraries are in the `src/lib`, and browser-specific extension setup files in `src/config`.  The build configuration is in `config.rb`, including the version number and the list of JS files to use.
 
 ## Full Build Environment
 
-For code that's unlikely to have cross-browser incompatibilities, the steps above may be all you need to make contributions.  You can edit the JS source code, make, test in Chrome, and create a git pull request with your changes.  If you're doing something with scary browser-specific issues (e.g. HTML5), you'll need to build and test for Firefox and Safari as well.
+For code that's unlikely to have cross-browser incompatibilities, git and rake may be all you need to make contributions.  You can edit the JS source code, build, test in Chrome, and submit your changes with a git pull request.  But if you're doing something with browser-specific issues (e.g. HTML5), you'll need to build and test for Firefox and Safari as well.
 
 ### Rake Tasks
 
@@ -39,9 +43,11 @@ Note: Safari doesn't do auto-updates by default, but this preference can be chan
 
 ## Extension Modules
 
-Salvager works by modifying objects in Goko's existing Javascript namespace.  This is a horrible programming environment and it creates some unique problems.  Salvager addresses those problems with a framework for loading JS-modifying extension code modules in a consistent and predictable way.
+Salvager uses a customized module framework to approximate a synchronous loading process.  It's ugly, but it's necessary to provide consistent behavior in its horrible programming environment.
 
-### Async problems
+Giving up asynchronous loading means Salvager takes a small performance hit, but ensures that its changes happen properly regardless of the order and speed at which Goko loads.  Since Salvager doesn't perform any resource intensive or high-latency tasks, you'll probably never notice the hit unless.
+
+### The Problem
 
 Goko's initialization code involves a lot of asynchronous queries and [Callback Hell](http://callbackhell.com/).  While this can be faster than doing everything synchronously, it means that the order in which objects are instantiated is both unclear and unreliable.  Much of the client's erratic behavior (login errors, black screen, etc.) is caused by code that doesn't properly account for its asynchronous environment.
 
@@ -49,12 +55,12 @@ The problem is even worse for Salvager, which runs in Goko's Javascript namespac
 
 Unreliable load order is a problem when modifying existing code.  For example, to display custom avatars, Salvager overrides Goko's `FS.AvatarHelper.loadAvatarImage()` function.  If Salvager loads this function before Goko loads the original version, Goko's version will override Salvager's and you get the default avatars.
 
-### Salvager modules
+### Salvager's Solution
 
-Salvager's solution is the `module_loader.js` class.  It's an amateur attempt to impose some sanity on the extension-modified asynchronous Javascript world by:
+Salvager's addresses the load order issues with the `module_loader.js` class.  It attempts to restore some sanity by:
 
-1. Specifying a synchronous load order for the extension modules
-2. Specifying each module's JS and DOM dependencies
+1. Specifying each module's JS and DOM dependencies
+2. Specifying a synchronous load order for the extension modules
 3. Encapsulating each module's Goko-dependent code in a `load()` method
 
 The avatars.js file, contains a list of object dependencies:
@@ -67,7 +73,7 @@ mod.dependencies = [
     '.fs-rs-logout-row'
 ];
 ```
-The module loader wait to run the avatars `load()` method until Goko has instantiated all of these JS objects.  It also waits until the element identified by jQuery as `$(".fs-rs-logout-row")` has been added to the DOM.  This ensures that the avatars module can make its changes safely and avoid having them overridden.
+The module loader wait to run the avatars `load()` method until Goko has instantiated all of these JS objects.  This ensures that the avatars module can make its changes safely and avoid having them overridden.  It also waits until the element identified by jQuery as `$(".fs-rs-logout-row")` has been added to the DOM.  This ensures that the "Change Avatar" link can be added in the right place.
 
 Second, the module load order is specified in module_loader.js, which makes it possible for modules to depend on one another:
 ```
@@ -80,19 +86,17 @@ var modNames = [
 ```
 The module loader waits for the settingsDialog module's `load()` method to finish before it runs the `load()` method from the avatars module.  This means that the avatars module can depend on the settingsDialog module (though ideally such dependencies should be kept to a minimum).
 
-Giving up asynchronous loading means Salvager takes a small performance hit, but ensures that its changes happen properly regardless of the order and speed at which Goko loads.  Since Salvager doesn't perform any resource intensive or high-latency tasks, you'll probably never notice the hit unless.
-
 ### Adding a module
 
-If you contribute a new feature to Salvager, you should create a new module for it.  Copy the framework in one of the existing modules, then change the name, the dependencies, and the load() function as appropriate for your code.  Add the new module's _name_ to the list in `module_loader.js` and add the module's JS _file_ to the list in `config.rb`.
+If you contribute a new feature to Salvager, you should create a new module for it.  Copy the framework in one of the existing modules, then modify its name, its dependencies, and its load() function.  The load() function should contain your changes, and anything you change should be specified in the dependencies.  Add the new module's _name_ to the list in `module_loader.js` and add the module's JS _file_ to the list in `config.rb`.
 
 ## Conventions
 
 ### Code Style
 
-Please try to more or less adhere to [jslint](http://www.jslint.com/) standards and include a `use strict;` line.  When you do deviate, please add a ``/*jslint`` header line and make sure your code passes jslint checking.  Most major text editors and IDEs have plugins for this purpose.
+Please try to adhere to [jslint](http://www.jslint.com/) Javascript style rules and include a `use strict;` line.  Deviating is fine, especially for the sillier checks like "forin", but please add a ``/*jslint`` header line and make sure your code passes jslint checking.  Most major text editors and IDEs have plugins for this purpose.
 
-The existing code may seem to follow some quirky and half-implemented conventions, like building the DOM dynamically with jQuery instead of blocks of HTML and using angularJS in some but not all of its UIs.  These are mostly accidents of history.  There's no need to conform to these apparent conventions as long as your code is readable.
+The existing code may seem to follow some quirky and half-implemented conventions, like building the DOM dynamically with jQuery and raw HTML blocks in others.  These are mostly historical accidents.  There's no need to conform to these apparent conventions as long as your code is readable.
 
 ### Branch Management
 
