@@ -45,7 +45,7 @@ Note: Safari doesn't do auto-updates by default, but this preference can be chan
 
 Salvager uses a customized module framework to approximate a synchronous loading process.  It's ugly, but it's necessary to provide consistent behavior in its horrible programming environment.
 
-Giving up asynchronous loading means Salvager takes a small performance hit, but ensures that its changes happen properly regardless of the order and speed at which Goko loads.  Since Salvager doesn't perform any resource intensive or high-latency tasks, you'll probably never notice the hit unless.
+Giving up asynchronous loading means Salvager takes a small performance hit, but ensures that its changes happen properly regardless of the order and speed at which Goko loads.  Since Salvager doesn't perform any resource intensive or high-latency tasks, you'll probably never notice the hit.
 
 ### The Problem
 
