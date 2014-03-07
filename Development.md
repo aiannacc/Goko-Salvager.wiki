@@ -63,8 +63,8 @@ mod.dependencies = [
     'Goko.Player.AvatarLoader',
     'Goko.Player.preloader',
     'FS.AvatarHelper',
-    '.fs-rs-logout-row',
-    'FS.LaunchScreen.View.Container'
+    'FS.LaunchScreen.View.Container',
+    '.fs-rs-logout-row'
 ];
 ```
 The module loader wait to run the avatars `load()` method until Goko has instantiated all of these JS objects.  It also waits until the element identified by jQuery as `$(".fs-rs-logout-row")` has been added to the DOM.  This ensures that the avatars module can make its changes safely and avoid having them overridden.
