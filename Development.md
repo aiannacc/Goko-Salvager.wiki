@@ -1,17 +1,24 @@
+This page has technical instructions for building the extension and making changes and contributions.  Feel free to modify it or suggest changes.
+
 ## Build Environment
 
-The minimum you'll need is an environment with [rake](http://rake.rubyforge.org/) and git.  That's enough to build and test an "unpacked" version of the extension in Chrome.
+The minimum you'll need is an environment with [rake](http://rake.rubyforge.org/).  That's actually enough to build and test an "unpacked" version of the extension in Chrome.  Like so:
+
+1. Download the source files (or `git clone` this repository)
+2. Run `rake chrome:build` from the source files' directory
+
+This will assemble the extension files into the `build/chrome` directory.  To install it Turn on "Developer Mode" on Chrome's Extensions page and then click "Load unpacked extension..." and open the build/chrome directory.
 
 To produce packaged extension files for Chrome (.crx), Firefox (.xpi), and Safari (.safariextz), you'll need additional tools.
 * For Chrome: zip
 * For Firefox: [Mozilla Add-Ons SDK](https://developer.mozilla.org/en-US/Add-ons/SDK)
 * For Safari: [Safari Developer license](https://developer.apple.com/devcenter/safari/index.action), [tweaked version of xar](https://github.com/mackyle/xar)
 
-### Rake Build Tasks
+### Rake Tasks
 
 The main extension files are stored in the src/ext directory.  Support files are in src/dev, and required third-party libraries are in the src/lib.  Each browser has a set of configuration files that are stored in src/config.
 
-The default rake task (run as just "rake") will attempt to build packaged extension files for all three browsers.  You can also do just `rake chrome:build` or similar for Firefox and Safari (run "rake -T" for a full list).  The `config.rb` file contains information that gets inserted into the browser manifest files during build (version number, css files to include, etc.).
+There are rake build tasks for each browser (e.g. `rake firefox:build`), as well as build cleaning and deployment tasks (run `rake -T` for a full list).  The default task (run just `rake`) attempts to builds packaged versions of the extension for all three browsers.
 
 ### Deployment
 
