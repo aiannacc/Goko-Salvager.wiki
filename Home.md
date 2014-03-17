@@ -16,8 +16,8 @@ This is the github page for Salvager, a browser extension for Goko Online Domini
 * Game Interface:
   * [Log Viewer & Chat Sidebar](wiki/User-Settings#sidebar)
   * [VP Counter](wiki/User-Settings#vp-counter)
-* [Blacklist](wiki/Features#blacklist-settings)
-* [Auto-kick](wiki/Features#table-settings-autokick-and-vponoff)
+* [Blacklist](wiki/User-Settings#blacklist-settings)
+* [Auto-kick](wiki/User-Settings#table-settings-autokick-and-vponoff)
 * [Semi-Random Kingdom Generator](wiki/Kingdom-Generator)
 
 **Bug Reports and Feature Requests:**
