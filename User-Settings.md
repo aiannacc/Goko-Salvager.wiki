@@ -26,6 +26,18 @@ Both Isotropish and Goko "Pro" ratings are based on Microsoft's [TrueSkill](http
 
 If you turn on Isotropish ratings and find that your rating is negative, don't panic or feel discouraged.  The default rating is zero, so nearly half of all players have negative ratings.  Consider an Isotropish rating of 0 to be the equivalent of maybe a Goko Pro rating of 2000.
 
+### Autokick
+
+Enable these features to make your game title specify who can join your table and who will be automatically kicked if they try.
+
+**By Rating Range:** Specify a minimum rating like "3000+" or "3k+" to limit your games to players with a Goko rating of at least 3000.  You can also specify a maximum rating like "4000-" or a range of ratings like "3000-4000."  Salvager can understand any four-digit ratings like "4300", and and any decimal rating followed by a "k" like "4.3k".
+
+Example: "JoeM's Game, All cards 4500+"
+
+**By Player Name:** Include Only the named player can join your game.  Anyone else will be instantly kicked.  Note that the spelling must be exact, including spaces and capitalization.
+
+Example: "For JoeM"
+
 ### Quick Game:
 
 Salvager replaces the "Play Now" button in the default lobby UI with a "Quick Game" button which creates a new table using the Quick Game settings you specify here.  Unlike games created by the Play Now button, these settings will not be reset when you log out or when you create a table with a different title.
@@ -78,21 +90,3 @@ You can also choose to automatcially kick, no-automatch, and censor the people w
 "Kingdom Generator" will display a popup when you create a Casual or Unrated game that allows you to specify either an exact kingdom to play with or general rules for what can be in the kingdom.  See the [Kingdom Generator documentation](https://github.com/aiannacc/Goko-Salvager/wiki/Kingdom-Generator) for usage.  Note that this option has no effect on Pro games.
 
 Enable "Extra Logging" if you encounter a problem with Goko Salvager and wish to post a more detailed bug report.  Enable the option, reproduce the error, and then open and copy your Javascript log (Ctrl-Shift-J on most browsers.  Post the log and a screenshot, if applicable, to [the GokoSalvager support thread on forum.dominionstrategy.com](http://forum.dominionstrategy.com/index.php?topic=8163.msg355447#new).
-
-## Table Settings: Autokick and #VPON/OFF
-
-These settings are not part of the User Settings dialog.  You apply them by including them in your table name.  For example, my usual table name is "All Cards 4500+ #VPON".
-
-### Rating Range
-
-Specify a minimum rating like "3000+" or "3k+" to limit your games to players with a Goko rating of at least 3000.  If a lower-rated player attempts to join your game, he will be instantly kicked (his avatar may briefly appear at your table, but you won't receive a notification and this won't prevent other players from joining).
-
-You can also specify a maximum rating like "4000-" or a range of ratings like "3000-4000."  Salvager can understand any four-digit ratings like "4300", and and any decimal rating followed by a "k" like "4.3k".  The rating range applies to Pro ratings if you have configured Salvager to display Pro or Isotropish ratings, and to Casual ratings otherwise.
-
-### "For PlayerName"
-
-Only the named player can join your game.  Anyone else will be instantly kicked.  Note that the spelling must be exact, including spaces and capitalization.
-
-### "#VPON" and "#VPOFF"
-
-These command lock the VP counter on or off.  If you put "#VPON" in your game title, then the counter will be enabled even if your opponent later says "#vpoff" in chat.  You can still toggle the counter by mutual consent by having all players type "#vpx" in chat.
