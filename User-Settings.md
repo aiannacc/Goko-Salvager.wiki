@@ -78,3 +78,21 @@ You can also choose to automatcially kick, no-automatch, and censor the people w
 "Kingdom Generator" will display a popup when you create a Casual or Unrated game that allows you to specify either an exact kingdom to play with or general rules for what can be in the kingdom.  See the [Kingdom Generator documentation](https://github.com/aiannacc/Goko-Salvager/wiki/Kingdom-Generator) for usage.  Note that this option has no effect on Pro games.
 
 Enable "Extra Logging" if you encounter a problem with Goko Salvager and wish to post a more detailed bug report.  Enable the option, reproduce the error, and then open and copy your Javascript log (Ctrl-Shift-J on most browsers.  Post the log and a screenshot, if applicable, to [the GokoSalvager support thread on forum.dominionstrategy.com](http://forum.dominionstrategy.com/index.php?topic=8163.msg355447#new).
+
+## Table Settings: Autokick and #VPON/OFF
+
+These settings are not part of the User Settings dialog.  You apply them by including them in your table name.  For example, my usual table name is "All Cards 4500+ #VPON".
+
+### Rating Range
+
+Specify a minimum rating like "3000+" or "3k+" to limit your games to players with a Goko rating of at least 3000.  If a lower-rated player attempts to join your game, he will be instantly kicked (you may see him briefly in your game, but you won't receive a notification sound or popup).
+
+You can also specify a maximum rating like "4000-" or a range of ratings like "3000-4000."  Salvager can understand any four-digit ratings like "4300", and and any decimal rating followed by a "k" like "4.3k".
+
+### For [PlayerName]
+
+Only the named player can join your game.  Anyone else will be instantly kicked.  Note that the spelling must be exact, including spaces and capitalization.
+
+### #VPON or #VPOFF
+
+These command lock the VP counter on or off.  If you put "#VPON" in your game title, then the counter will be enabled even if your opponent later says "#vpoff" in chat.  Note that you can still enable/disable the counter by mutual consent by typic "#vpx" in chat.
