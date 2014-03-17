@@ -30,7 +30,7 @@ If you turn on Isotropish ratings and find that your rating is negative, don't p
 
 Salvager replaces the "Play Now" button in the default lobby UI with a "Quick Game" button which creates a new table using the Quick Game settings you specify here.  Unlike games created by the Play Now button, these settings will not be reset when you log out or when you create a table with a different title.
 
-## Game Settigns
+## Game Settings
 
 ### Sidebar
 
