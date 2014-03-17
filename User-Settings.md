@@ -14,8 +14,8 @@ Both Isotropish and Goko "Pro" ratings are based on Microsoft's [TrueSkill](http
 
 **Isotropish Rating System:**
 * Exact Trueskill implementation
-* Rating is expected skill minus uncertainty (mu - sigma)
 * Only 2-player pro-rated games are counted
+* Rating "Level" is expected skill minus three times uncertainty (mu - 3*sigma)
 
 **Goko "Pro" System:**
 * Closed-source, modified version of TrueSkill
