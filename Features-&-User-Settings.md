@@ -30,13 +30,13 @@ If you turn on Isotropish ratings and find that your rating is negative, don't p
 
 ### Autokick
 
-Enable these features to make your game title specify who can join your table and who will be automatically kicked if they try.
+Use your game title to specify what type of opponent you're looking for.  Players who don't meet your criteria will be automatically kicked.
 
 **By Rating Range:** Specify a minimum rating like "3000+" or "3k+" to limit your games to players with a Goko rating of at least 3000.  You can also specify a maximum rating like "4000-" or a range of ratings like "3000-4000."  Salvager can understand any four-digit ratings like "4300", and and any decimal rating followed by a "k" like "4.3k".
 
 *Example: "JoeM's Game, All cards 4500+"*
 
-**By Player Name:** Include Only the named player can join your game.  Anyone else will be instantly kicked.  Note that the spelling must be exact, including spaces and capitalization.
+**By Player Name:** Include Only the named player can join your game.  Anyone else will be instantly kicked.  The spelling include any spaces and punctuation, but is not case-sensitive.
 
 *Example: "Tim's Game - For JoeM"*
 
