@@ -1,3 +1,5 @@
+*Note: Some of these features will not be available until the next major release (v2.5)*
+
 ## Lobby Settings
 
 ### Notifications
@@ -32,11 +34,11 @@ Enable these features to make your game title specify who can join your table an
 
 **By Rating Range:** Specify a minimum rating like "3000+" or "3k+" to limit your games to players with a Goko rating of at least 3000.  You can also specify a maximum rating like "4000-" or a range of ratings like "3000-4000."  Salvager can understand any four-digit ratings like "4300", and and any decimal rating followed by a "k" like "4.3k".
 
-Example: "JoeM's Game, All cards 4500+"
+*Example: "JoeM's Game, All cards 4500+"*
 
 **By Player Name:** Include Only the named player can join your game.  Anyone else will be instantly kicked.  Note that the spelling must be exact, including spaces and capitalization.
 
-Example: "For JoeM"
+*Example: "Tim's Game - For JoeM"*
 
 ### Quick Game:
 
@@ -46,9 +48,9 @@ Salvager replaces the "Play Now" button in the default lobby UI with a "Quick Ga
 
 ### Sidebar
 
-"Show Sidebar" replaces the default Goko game log (monochrome, pops up over the game area) with a color-coded version to the side of the game area.
+**Show Sidebar:** replaces the default Goko game log (monochrome, pops up over the game area) with a color-coded version to the side of the game area.
 
-"Replace Goko chat window" also moves the in-game chat popup to the side, so that it doesn't obscure the game.
+**Replace Goko chat window:** Moves the in-game chat popup to the side so that it doesn't obscure the game.
 
 ### VP Counter
 
@@ -60,22 +62,28 @@ Type "#vpon" in chat to send an automated message describing the VP counter and 
 
 The VP counter can also be enabled or disabled by including "#VPON" or "#VPOFF" in the game title.  This setting will trump "#vpon/off" messages typed into chat.
 
-### Stack duplicate cards
+### Animation Speed Tweaks
 
-The UI's default behavior is to stack multiple copies of the same card only when your hand is larger than 10 cards.  This option makes duplicates stack regardless of hand size.
+These options tweak the defaults animation speed options.
 
-### Greeting Message
+**More Consistent Speeds:** By default, certain animations do not speed up when you switch to "Fast" mode.  Most notably, there is a 1-second pause when gaining a card in all modes except for "Very Fast."  This option makes all animation speeds scale uniformly, so the carfd gain animation is twice as fast in "Fast" as in "Normal," just like all the other animations are.
 
-Send an automated chat message at the start of each game.  No, we don't plan to implement an automated post-game message.  Note that the unmodified version of the client has a bug that can result in early chat messages not being received by your opponent.  So if your opponent is not using Salvager, he may not receive your automated greeting.
+**Speed up "Normal" and "Fast" modes:** Makes these modes each about 50% faster.  Experienced players who wish there was a mode between "Fast" and "Very Fast" should enable this.
+
+### Misc Game Interface Settins:
+
+**Stack duplicate cards:** By default, the UI only stacks duplicate copies of the same card when you hand has at least 10 cards.  This option makes duplicates stack regardless of hand size.
+
+**Greeting Message:** Send an automated chat message at the start of each game.  Note that the unmodified client has a bug that can result in early chat messages not being received.  So if your opponent is not using Salvager, he may not receive this automated greeting.
 
 ## Blacklist Settings
 
 ### Personal Blacklist
 
 Add irritating players to your blacklist.  You can choose whether or not:
-* Kick: Automatically kick them if they join your game
-* NoAM: Tell the Automatch system not to match you with them
-* Censor: Block their avatar, games, and chat from appearing in the lobby 
+* **Kick:** Automatically kick them if they join your game
+* **NoAM:** Tell the Automatch system not to match you with them
+* **Censor:** Hide their avatar, games, and chat from appearing in the lobby 
 
 While the other extension settings are only stored locally on your browser, a copy of your Blacklist is saved on gokosalvager.com.  This makes it possible for you to import your blacklist onto any new computer or browser you want to play on.
 
@@ -87,6 +95,6 @@ You can also choose to automatcially kick, no-automatch, and censor the people w
 
 ## Misc Settings
 
-"Kingdom Generator" will display a popup when you create a Casual or Unrated game that allows you to specify either an exact kingdom to play with or general rules for what can be in the kingdom.  See the [Kingdom Generator documentation](https://github.com/aiannacc/Goko-Salvager/wiki/Kingdom-Generator) for usage.  Note that this option has no effect on Pro games.
+**Kingdom Generator:** will display a popup when you create a Casual or Unrated game that allows you to specify either an exact kingdom to play with or general rules for what can be in the kingdom.  See the [Kingdom Generator documentation](https://github.com/aiannacc/Goko-Salvager/wiki/Kingdom-Generator) for usage.  Note that this option has no effect on Pro games.
 
-Enable "Extra Logging" if you encounter a problem with Goko Salvager and wish to post a more detailed bug report.  Enable the option, reproduce the error, and then open and copy your Javascript log (Ctrl-Shift-J on most browsers.  Post the log and a screenshot, if applicable, to [the GokoSalvager support thread on forum.dominionstrategy.com](http://forum.dominionstrategy.com/index.php?topic=8163.msg355447#new).
+**Extra Logging:** Enable this before creating a bug report if you find a reproducible error.  Enable the option, reproduce the error, and then open and copy your Javascript log (Ctrl-Shift-J on most browsers).  Copy the complete log and post it to [the GokoSalvager support thread on forum.dominionstrategy.com](http://forum.dominionstrategy.com/index.php?topic=8163.msg355447#new).
