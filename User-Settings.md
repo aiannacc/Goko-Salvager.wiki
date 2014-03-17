@@ -70,7 +70,7 @@ These options tweak the defaults animation speed options.
 
 **Speed up "Normal" and "Fast" modes:** Makes these modes each about 50% faster.  Experienced players who wish there was a mode between "Fast" and "Very Fast" should enable this.
 
-### Misc Game Interface Settins:
+### Misc Game UI:
 
 **Stack duplicate cards:** By default, the UI only stacks duplicate copies of the same card when you hand has at least 10 cards.  This option makes duplicates stack regardless of hand size.
 
