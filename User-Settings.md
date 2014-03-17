@@ -85,14 +85,14 @@ These settings are not part of the User Settings dialog.  You apply them by incl
 
 ### Rating Range
 
-Specify a minimum rating like "3000+" or "3k+" to limit your games to players with a Goko rating of at least 3000.  If a lower-rated player attempts to join your game, he will be instantly kicked (you may see him briefly in your game, but you won't receive a notification sound or popup).
+Specify a minimum rating like "3000+" or "3k+" to limit your games to players with a Goko rating of at least 3000.  If a lower-rated player attempts to join your game, he will be instantly kicked (his avatar may briefly appear at your table, but you won't receive a notification and this won't prevent other players from joining).
 
-You can also specify a maximum rating like "4000-" or a range of ratings like "3000-4000."  Salvager can understand any four-digit ratings like "4300", and and any decimal rating followed by a "k" like "4.3k".
+You can also specify a maximum rating like "4000-" or a range of ratings like "3000-4000."  Salvager can understand any four-digit ratings like "4300", and and any decimal rating followed by a "k" like "4.3k".  The rating range applies to Pro ratings if you have configured Salvager to display Pro or Isotropish ratings, and to Casual ratings otherwise.
 
-### For [PlayerName]
+### "For PlayerName"
 
 Only the named player can join your game.  Anyone else will be instantly kicked.  Note that the spelling must be exact, including spaces and capitalization.
 
-### #VPON or #VPOFF
+### "#VPON" and "#VPOFF"
 
-These command lock the VP counter on or off.  If you put "#VPON" in your game title, then the counter will be enabled even if your opponent later says "#vpoff" in chat.  Note that you can still enable/disable the counter by mutual consent by typic "#vpx" in chat.
+These command lock the VP counter on or off.  If you put "#VPON" in your game title, then the counter will be enabled even if your opponent later says "#vpoff" in chat.  You can still toggle the counter by mutual consent by having all players type "#vpx" in chat.
