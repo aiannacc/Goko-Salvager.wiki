@@ -9,6 +9,8 @@ Based on the popular [Microsoft TrueSkill](http://research.microsoft.com/en-us/p
 * Ratings are bounded below at zero, which distorts low-rated players' ratings
 * Includes games played with 3-6 players, which are difficult to evaluate alongside 2-player games
 * Games against guests receive excess weight, which allows an easy way to [cheat the leaderboard](http://gokologs.drunkensailor.org/logsearch?p1name=alibenballa&startdate=08%2F05%2F2012&enddate=03%2F16%2F2014&rating=pro%2B&limit=20&submitted=true)
+
+The following also used to be problems, though they may have been fixed by now:
 * Various bugs cause the winner to be incorrectly identified in ~1/1000 games
 * Includes games which never started because the server failed to connect one or more players
 
