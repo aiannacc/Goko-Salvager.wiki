@@ -8,26 +8,8 @@ You can receive audio and/or visual notifications when someone joins your game, 
 
 ### Lobby Ratings
 
-By default, the list of players in the lobby is unsorted and displays each player's Goko "Casual" rating.  You can choose to display and sort by Goko "Pro" or [Isotropish](http://www.isotropish.com) ratings instead.
-
-Both Isotropish and Goko "Pro" ratings are based on Microsoft's [TrueSkill](http://research.microsoft.com/en-us/projects/trueskill/) ranking system, but there are several differences in the implementations.  Note that Goko has never released the code for their rating algorithm, so this list of their modifications may not be complete:
-
-**Isotropish Rating System:**
-* Exact Trueskill implementation
-* Only 2-player pro-rated games are counted
-* Rating "Level" is expected skill minus three times uncertainty (mu - 3*sigma)
-
-**Goko "Pro" System:**
-* Closed-source, modified version of TrueSkill
-* Rating is expected skill minus two times uncertainty (mu - 2*sigma)
-* Uncertainty increases over time (and hence rating falls) if you don't play
-* Games with 2-6 players are all counted
-* Ratings are bounded below at zero
-* Overweights games against guests, allowing players like [alibenballa to cheat the leaderboard](http://gokologs.drunkensailor.org/logsearch?p1name=alibenballa&p1score=any&p2name=&startdate=08%2F05%2F2012&enddate=03%2F16%2F2014&supply=&nonsupply=&rating=pro%2B&pcount=2&colony=any&bot=false&shelters=any&guest=false&minturns=&maxturns=&quit=false&resign=any&limit=20&submitted=true&offset=0)
-* Certain rare bugs (~1/1000 games) cause the winner to be incorrectly identified
-
-If you turn on Isotropish ratings and find that your rating is negative, don't panic or feel discouraged.  The default rating is zero, so nearly half of all players have negative ratings.  Consider an Isotropish rating of 0 to be the equivalent of maybe a Goko Pro rating of 2000.
-
+By default, the list of players in the lobby is unsorted and displays each player's Goko "Casual" rating.  You can choose to display and sort by Goko "Pro" or [Isotropish](http://www.isotropish.com) ratings instead.  Read [more about the two rating systems](./Rating-Systems).
+  
 ### Autokick
 
 Use your game title to specify what type of opponent you're looking for.  Players who don't meet your criteria will be automatically kicked.
