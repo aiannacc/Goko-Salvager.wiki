@@ -1,6 +1,6 @@
 # Salvager
 
-**[Features:](wiki/User-Settings)**
+**[Features:](wiki/Features-&-User-Settings)**
 * Lobby:
   * [Automatch](wiki/Automatch)
   * [Quick Game](wiki/Features-&-User-Settings#quick-game)
