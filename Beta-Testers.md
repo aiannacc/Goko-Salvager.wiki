@@ -2,7 +2,7 @@
 
 Beta versions include new features that have yet to be incorporated into the official release version.  The dev team has already tested the new features, but bugs are still possible.  Such bugs have mostly been innocuous in the past: conditions under which new features don't actually do anything, not problems that crash the client in the middle of the game.
 
-The point of beta releases is for these bugs to be discovered and reported by cool heads who already know and love the Salvager extension, rather than by new users who will flip out or uninstall the extension if they encounter a bug and who wouldn't know how to report it anyway.  Bug reports should be submitted as [github issues](../issues) or on the [DominionStrategy forum thread](http://forum.dominionstrategy.com/index.php?topic=8163.new#new).  Please include a copy of your browser's console log (Ctrl-Shift-J, then copy the text) and a screenshot if appropriate.
+The point of beta releases is for these bugs to be discovered and reported by cool heads who already know and love the Salvager extension, rather than by new users who will flip out if they encounter a bug and who wouldn't know how to report it anyway.  Bug reports should be submitted as [github issues](../issues) or on the [DominionStrategy forum thread](http://forum.dominionstrategy.com/index.php?topic=8163.new#new).  Please include a copy of your browser's console log (Ctrl-Shift-J, then copy the text) and a screenshot if appropriate.
 
 Until recently, one the biggest obstacles to being a beta tester was having to constantly uninstall and reinstall the extension as new versions come out.  That's fixed now.  Beta testers will get automatic updates just like everyone else.
 
