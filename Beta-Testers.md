@@ -7,7 +7,7 @@ The point of beta releases is for these bugs to be discovered and reported by co
 Until recently, one the biggest obstacles to being a beta tester was having to constantly uninstall and reinstall the extension as new versions come out.  That's fixed now.  Beta testers will get automatic updates just like everyone else.  This includes updating to the official release version when no beta is available.
 
 ### Installation
-* [Chrome version](https://www.gokosalvager.com:8888/chrome-latest-gokosalvager-forbetas.crx):  Right-click Save, then open Chrome's Extension settings (chrome://extensions) and drag it onto the page.
+* [Chrome version](https://www.gokosalvager.com:8888/chrome-latest-gokosalvager-forbetas.crx):  Right-click Save, then open Chrome's Extension settings (chrome://extensions) and drag the file onto the page.
 * [Firefox version](https://www.gokosalvager.com:8888/firefox-latest-gokosalvager-forbetas.xpi):  Just left-click the link, probably.  Depending on your Firefox settings, you may need to save the file and then install it manually from the Add-ons dialog, using "Install Add-ons from file."
 * [Safari](https://www.gokosalvager.com:8888/safari-latest-gokosalvager-forbetas.safariextz):  Right-click Save, then double-click the file.  Enable auto-updates in Preferences/Extensions.
 
