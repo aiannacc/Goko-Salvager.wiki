@@ -11,4 +11,4 @@ Until recently, one the biggest obstacles to being a beta tester was having to c
 * [Firefox version](https://www.gokosalvager.com:8888/firefox-latest-gokosalvager-forbetas.xpi):  Just left-click the link, probably.  If that doesn't work, save the file, open the Add-ons dialog, and click "Install Add-ons from file."
 * [Safari](https://www.gokosalvager.com:8888/safari-latest-gokosalvager-forbetas.safariextz):  Right-click Save, then double-click the file.  Enable auto-updates in Preferences/Extensions.
 
-Your newly installed extension should appear in your list of extensions as "Goko Dominion Salvager (beta tester version)."  Be sure to disable the regular version.  You can keep it installed, though, in case you want to switch back temporarily.
+Your newly installed extension should appear in your list of extensions as "Goko Dominion Salvager (beta tester version)."  Be sure to disable the regular version.  You can keep it installed, though, in case you want to switch back and forth.
