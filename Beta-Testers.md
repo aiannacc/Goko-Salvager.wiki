@@ -9,6 +9,6 @@ Until recently, one the biggest obstacles to being a beta tester was having to c
 ### Installation
 * Chrome manual install: [download the .crx file](https://www.gokosalvager.com:8888/chrome-latest-gokosalvager-forbetas.crx), then open Chrome's Extension settings (chrome://extensions) and drag the .crx file onto the page. (Beta version not available from Chrome Web Store)
 * Firefox manual install: [download the .xpi file](https://www.gokosalvager.com:8888/firefox-latest-gokosalvager-forbetas.xpi).  Just click the link to install, probably.  Depending on your Firefox settings, you may need to save the file and then install it manually from the Add-ons dialog, using "Install Add-ons from file."
-* Safari manual install:[download the .safariextz file](https://www.gokosalvager.com:8888/safari-latest-gokosalvager-forbetas.safariextz), then double-click on it to add it to Safari.
+* Safari manual install:[download the .safariextz file](https://www.gokosalvager.com:8888/safari-latest-gokosalvager-forbetas.safariextz), then double-click on it to add it to Safari.  Enable auto-updates in Preferences/Extensions.
 
 Your newly installed extension should appear in your list of extensions as "Goko Dominion Salvager (beta tester version)."  Be sure to disable the regular version.  You can keep it installed, though, in case you want to switch back temporarily.
