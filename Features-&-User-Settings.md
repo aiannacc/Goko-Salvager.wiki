@@ -18,9 +18,9 @@ Use your game title to specify what type of opponent you're looking for.  Player
 
 *Example: "JoeM's Game, All cards 4500+"*
 
-**By Player Name:** Include Only the named player can join your game.  Anyone else will be instantly kicked.  The spelling include any spaces and punctuation, but is not case-sensitive.
+**By Player Name:** Include Only the named player can join your game.  The spelling include any spaces and punctuation, but is not case-sensitive.
 
-*Example: "Tim's Game - For JoeM"*
+*Example: "Tim's Game - for joem"*
 
 ### Quick Game:
 
