@@ -1,4 +1,4 @@
-*Note: Some of these features will not be available until the next major release (v2.5)*
+*Note: Some of these features are currently only available in the beta version (v2.5)*
 
 ## Lobby Settings
 
