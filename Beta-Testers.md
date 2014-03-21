@@ -1,4 +1,4 @@
-Beta versions include new features that have yet to be incorporated into the official release version.  The dev team will have already tested the new features, but be aware that bugs are still possible.  If you encounter one, we'd be very grateful to you for posting about it in a github issue or on the Dominion Strategy forums.
+Beta versions include new features that have yet to be incorporated into the official release version.  The dev team has already tested the new features, but be aware that bugs are still possible.  If you encounter one, we'd be very grateful to you for posting about it in a github issue or on the Dominion Strategy forums.
 
 ### Installation
 * Chrome manual install: [download the .crx file](https://www.gokosalvager.com:8888/chrome-latest-gokosalvager-forbetas.crx), then open Chrome's Extension settings (chrome://extensions) and drag the .crx file onto the page. (Beta version not available from Chrome Web Store)
