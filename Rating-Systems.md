@@ -1,7 +1,7 @@
 Salvager offers an option to display "Isotropish" ratings in addition to or instead of Goko's "Casual" or "Pro" systems.
 
 ### Goko "Casual" Ratings
-These ratings are a bit of a joke.  Because you can view and even specify the kingdom in advance, players can simply avoid games with kingdoms they aren't confident about.  Even worse, you top the leaderboard by creating a kingdom you're good at and [playing it over and over again against bots](http://gokologs.drunkensailor.org/logsearch?p1name=leck&rating=casual&startdate=08%2F05%2F2012&enddate=03%2F19%2F2014&bot=true&limit=900&submitted=true).
+These ratings are a bit of a joke.  Because you can view and even specify the kingdom in advance, players can simply avoid games with kingdoms they aren't confident about.  Even worse, you can top the leaderboard by creating a kingdom you're good at and [playing it over and over again against bots](http://gokologs.drunkensailor.org/logsearch?p1name=leck&rating=casual&startdate=08%2F05%2F2012&enddate=03%2F19%2F2014&bot=true&limit=900&submitted=true).
 
 ### Goko "Pro" Ratings
 Based on the popular [Microsoft TrueSkill](http://research.microsoft.com/en-us/projects/trueskill/) sustem and includes only random-kingdom "Pro" games.  This is far more legitimate than the Casual system, but unfortunately it includes several major deviations from the original TrueSkill algorithm.  Goko has never released a full list of their deviations public, but they include at least the following:
