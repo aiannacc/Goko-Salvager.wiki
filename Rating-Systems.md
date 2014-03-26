@@ -10,7 +10,7 @@ Based on the popular [Microsoft TrueSkill](http://research.microsoft.com/en-us/p
 * Ratings changes per game far larger than in ordinary TrueSkill, resulting in highly volatile rankings
 * Includes games played with 3-6 players, which are difficult to evaluate alongside 2-player games
 * Games against guests receive excess weight, which allows an easy way to [cheat the leaderboard](http://gokologs.drunkensailor.org/logsearch?p1name=alibenballa&startdate=08%2F05%2F2012&enddate=03%2F16%2F2014&rating=pro%2B&limit=20&submitted=true)
-* Occasionally, [no rating change will be recorded](http://forum.makingfun.com/showthread.php?4205-0-point-for-a-win) for a win (or loss)
+* Occasionally, [no rating change will be recorded](http://forum.makingfun.com/showthread.php?4205-0-point-for-a-win)
 
 The following also used to be problems, though they may have been fixed by now:
 * Various bugs cause the winner to be incorrectly identified in ~1/1000 games
