@@ -6,13 +6,14 @@ These ratings are a bit of a joke.  Because you can view and even specify the ki
 ### Goko "Pro" Ratings
 Based on the popular [Microsoft TrueSkill](http://research.microsoft.com/en-us/projects/trueskill/) sustem and includes only random-kingdom "Pro" games.  This is far more legitimate than the Casual system, but unfortunately it includes several major deviations from the original TrueSkill algorithm.  Goko has never released a full list of these deviations, but they include at least the following:
 * Uncertainty increases (and hence rating falls) every day that you don't play
-* Ratings are bounded below at zero, distorting low-rated players' ratings
 * Includes games played with 3-6 players, which are difficult to evaluate alongside 2-player games
-* Occasionally, [no rating change will be recorded](http://forum.makingfun.com/showthread.php?4205-0-point-for-a-win)
+* Ratings are bounded below at zero
 
-The following also used to be problems, though they may have been fixed by now:
-* Various bugs cause the winner to be incorrectly identified in ~1/1000 games
-* Points awarded to the "winner" when server errors prevent his opponent from starting the game
+There are also some bugs in the system:
+* Occasionally, [no rating change will be recorded](http://forum.makingfun.com/showthread.php?4205-0-point-for-a-win)
+* Older bugs, might have been fixed by MakingFun by now:
+  * Various bugs cause the winner to be incorrectly identified in ~1/1000 games
+  * Points awarded to the "winner" when server errors prevent his opponent from starting the game
 
 ### ["Isotropish"](http://www.isotropish.com) (TrueSkill) Ratings
 Intended as an alternative to Goko "Pro" ratings, this is simply an exact TrueSkill implementation.  It includes only 2-player "Pro" games, ignores games where one or both players never connected, and adjusts for the Goko bugs that cause the winner to be incorrectly identified.
