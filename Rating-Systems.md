@@ -6,10 +6,9 @@ These ratings are a bit of a joke.  Because you can view and even specify the ki
 ### Goko "Pro" Ratings
 Based on the popular [Microsoft TrueSkill](http://research.microsoft.com/en-us/projects/trueskill/) sustem and includes only random-kingdom "Pro" games.  This is far more legitimate than the Casual system, but unfortunately it includes several major deviations from the original TrueSkill algorithm.  Goko has never released a full list of these deviations, but they include at least the following:
 * Uncertainty increases (and hence rating falls) every day that you don't play
-* Ratings are bounded below at zero, distorting all low-rated players' ratings
+* Ratings are bounded below at zero, distorting low-rated players' ratings
 * Includes games played with 3-6 players, which are difficult to evaluate alongside 2-player games
 * Occasionally, [no rating change will be recorded](http://forum.makingfun.com/showthread.php?4205-0-point-for-a-win)
-* Initial uncertainty is unusually low, essentially which gives games against guests excess weight, allowing an easy way to [cheat the leaderboard](http://gokologs.drunkensailor.org/logsearch?p1name=alibenballa&startdate=08%2F05%2F2012&enddate=03%2F16%2F2014&rating=pro%2B&limit=20&submitted=true)
 
 The following also used to be problems, though they may have been fixed by now:
 * Various bugs cause the winner to be incorrectly identified in ~1/1000 games
