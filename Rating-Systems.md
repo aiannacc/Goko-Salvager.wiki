@@ -9,9 +9,7 @@ Based on the popular [Microsoft TrueSkill](http://research.microsoft.com/en-us/p
 * Daily increase in rating uncertainty
 * Includes games played with 3-6 players, which are difficult to evaluate alongside 2-player games
 * Points awarded to the "winner" when server errors prevent his opponent from joining the game
-* Games with guests are counted
-
-The guest game issue makes it unreasonably easy to [cheat the leaderboard](http://gokosalvager.com/logsearch?p1name=alibenballa&p1score=any&p2name=&startdate=08%2F05%2F2012&enddate=04%2F01%2F2014&supply=&nonsupply=&rating=pro%2B&pcount=2&colony=any&bot=false&shelters=any&guest=any&minturns=&maxturns=&quit=false&resign=any&limit=20&submitted=true&offset=0) by [throwing games from guest accounts](http://gokosalvager.com/static/logprettifier.html?20140216/log.5300847ce4b03bec90b29a7a.1392543402938.txt).
+* Games with guests are counted, even when connected from the same browser. This makes it easy to [cheat the leaderboard](http://gokosalvager.com/logsearch?p1name=alibenballa&p1score=any&p2name=&startdate=08%2F05%2F2012&enddate=04%2F01%2F2014&supply=&nonsupply=&rating=pro%2B&pcount=2&colony=any&bot=false&shelters=any&guest=any&minturns=&maxturns=&quit=false&resign=any&limit=20&submitted=true&offset=0) by [throwing games from guest accounts](http://gokosalvager.com/static/logprettifier.html?20140216/log.5300847ce4b03bec90b29a7a.1392543402938.txt).
 
 There are also some bugs in the system:
 * Occasionally, [no rating change will be recorded](http://forum.makingfun.com/showthread.php?4205-0-point-for-a-win)
