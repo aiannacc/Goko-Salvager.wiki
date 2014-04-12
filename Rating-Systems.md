@@ -1,9 +1,9 @@
-Salvager offers an option to display "Isotropish" ratings in addition to or instead of Goko's "Casual" or "Pro" systems.
+Salvager offers an option to display "Isotropish" ratings in addition to or instead of MakingFun/Goko's "Casual" or "Pro" systems.
 
-### Goko "Casual" Ratings
-These ratings are a bit of a joke.  Because you can view and even specify the kingdom in advance, players can simply avoid games with kingdoms they aren't confident about.  Even worse, you can top the leaderboard by creating a kingdom you're good at and [playing it over and over again against bots](http://gokologs.drunkensailor.org/logsearch?p1name=leck&rating=casual&startdate=08%2F05%2F2012&enddate=03%2F19%2F2014&bot=true&limit=900&submitted=true).
+### "Casual" Ratings
+Because you can view and even specify the kingdom in advance in Casual mode, players can simply avoid games with kingdoms they aren't confident about.  Even worse, you can top the leaderboard by creating a kingdom you're good at and [playing it over and over again against bots](http://gokologs.drunkensailor.org/logsearch?p1name=leck&rating=casual&startdate=08%2F05%2F2012&enddate=03%2F19%2F2014&bot=true&limit=900&submitted=true).
 
-### Goko "Pro" Ratings
+### "Pro" Ratings
 Based on the popular [Microsoft TrueSkill](http://research.microsoft.com/en-us/projects/trueskill/) sustem and includes only random-kingdom "Pro" games.  This is far more legitimate than the Casual system, but has features that some members of the DominionStrategy.com forums dislike:
 * Volatile ratings
 * Daily increase in rating uncertainty
@@ -16,6 +16,6 @@ There are also some bugs in the system:
 * Winner can be incorrectly identified in rare (~1/1000) situations
 
 ### ["Isotropish"](http://www.isotropish.com) (TrueSkill) Ratings
-Intended as an alternative to Goko "Pro" ratings, this is simply an exact TrueSkill implementation.  It includes only 2-player "Pro" games, ignores games where one or both players never connected, ignores games played against guests, and adjusts for the Goko bugs that cause the winner to be incorrectly identified.  It uses parameters that make its ratings less volatile than Goko Pro's.
+Intended as an alternative to MF/Goko "Pro" ratings, this is simply an exact TrueSkill implementation.  It includes only 2-player "Pro" games, ignores games where one or both players never connected, ignores games played against guests, and adjusts for the rare bugs that cause the winner to be incorrectly identified.  It uses parameters that make its ratings less volatile than MF/Goko Pro's.
 
-The Isotropish name is a pun on the old Dominion server "www.isotropic.com".  Isotropish uses the same TrueSkill parameter settings, so it ends up looking a fair amount like Isotropic's old leaderboard.  The one major difference is that Isotropic had a daily increase in uncertainty, while Isotropish does not.  Inactive players disappear from the Isotropish leaderboard display, but their ratings are not actually changed, so if they become active players again, they pick up where they left off.
+The Isotropish name is a pun on the old Dominion server "www.isotropic.com".  Isotropish uses similar TrueSkill parameter settings, so it ends up looking a fair amount like Isotropic's old leaderboard.
