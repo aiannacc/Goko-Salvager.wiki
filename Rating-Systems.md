@@ -12,8 +12,8 @@ Based on the popular [Microsoft TrueSkill](http://research.microsoft.com/en-us/p
 * Games with guests are counted, even when connected from the same browser. This makes it easy to [cheat the leaderboard](http://gokosalvager.com/logsearch?p1name=alibenballa&p1score=any&p2name=&startdate=08%2F05%2F2012&enddate=04%2F01%2F2014&supply=&nonsupply=&rating=pro%2B&pcount=2&colony=any&bot=false&shelters=any&guest=any&minturns=&maxturns=&quit=false&resign=any&limit=20&submitted=true&offset=0) by [throwing games from guest accounts](http://gokosalvager.com/static/logprettifier.html?20140216/log.5300847ce4b03bec90b29a7a.1392543402938.txt).
 
 There are also some bugs in the system:
-* Occasionally, [no rating change will be recorded](http://forum.makingfun.com/showthread.php?4205-0-point-for-a-win)
-* Various bugs cause the winner to be incorrectly identified in ~1/1000 games (Note: this was a problem in the past, but MF may have resolved it by now)
+* Occasionally, [no rating change will be recorded](http://forum.makingfun.com/showthread.php?4205-0-point-for-a-win).
+* Winner can be incorrectly identified in rare (~1/1000) situations
 
 ### ["Isotropish"](http://www.isotropish.com) (TrueSkill) Ratings
 Intended as an alternative to Goko "Pro" ratings, this is simply an exact TrueSkill implementation.  It includes only 2-player "Pro" games, ignores games where one or both players never connected, ignores games played against guests, and adjusts for the Goko bugs that cause the winner to be incorrectly identified.  It uses parameters that make its ratings less volatile than Goko Pro's.
