@@ -18,9 +18,13 @@ Reporting Bugs
 
 Please follow [these instructions](../wiki/Support#reporting-bugs).
 
-Automatic Updates
------------------
+Updates
+-------
+New versions get released maybe every two weeks or so (ideally).  Beta updates come out faster.
+
 All versions feature automatic updating, but your browser must be configured to allow it.  Specifically, Safari has extension updates disabled by default, and the Chrome store version will occasionally disable the updated version if/when the permissions have changed.
+
+If automatic updating isn't working for you, [check here for more info](../wiki/Updating).
 
 Main Features
 -------------
