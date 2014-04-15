@@ -1,6 +1,6 @@
 ### Help
 
-If you need help using Salvager, either post to the [support and discussion thread on forum.dominionstrategy.com](http://forum.dominionstrategy.com/index.php?topic=8163.msg367784#new) or email andrew.iannaccone@gmail.com.
+If you need help using Salvager, either post to the [support and discussion thread](http://forum.dominionstrategy.com/index.php?topic=8163.msg367784) or email andrew.iannaccone@gmail.com.
 
 ### Reporting Bugs
 
