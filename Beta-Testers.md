@@ -7,8 +7,8 @@ The point of beta releases is for these bugs to be discovered and reported by co
 Until recently, one the biggest obstacles to being a beta tester was having to constantly reinstall the extension as new versions come out.  That's fixed now.  Beta testers will get automatic updates just like everyone else.  That includes updating to the official version when no beta is available.
 
 ### Installation
-* [Chrome version](https://www.gokosalvager.com:8888/chrome-latest-gokosalvager-forbetas.crx):  Right-click Save, open Chrome's Extension settings, and [drag the file onto the Extensions page](http://www.zdnet.com/google-unapproved-chrome-extensions-require-manual-install-7000000997/).
-* [Firefox version](https://www.gokosalvager.com:8888/firefox-latest-gokosalvager-forbetas.xpi):  Just left-click the link, probably.  If that doesn't work, save the file, open the Add-ons dialog, and click "Install Add-ons from file."
-* [Safari](https://www.gokosalvager.com:8888/safari-latest-gokosalvager-forbetas.safariextz):  Right-click Save, then double-click the file.  Enable auto-updates in Preferences/Extensions.
+* [Chrome version](https://www.gokosalvager.com/chrome-latest-gokosalvager-forbetas.crx):  Right-click Save, open Chrome's Extension settings, and [drag the file onto the Extensions page](http://www.zdnet.com/google-unapproved-chrome-extensions-require-manual-install-7000000997/).
+* [Firefox version](https://www.gokosalvager.com/firefox-latest-gokosalvager-forbetas.xpi):  Just left-click the link, probably.  If that doesn't work, save the file, open the Add-ons dialog, and click "Install Add-ons from file."
+* [Safari](https://www.gokosalvager.com/safari-latest-gokosalvager-forbetas.safariextz):  Right-click Save, then double-click the file.  Enable auto-updates in Preferences/Extensions.
 
 Your newly installed extension should appear in your list of extensions as "Goko Dominion Salvager (beta tester version)."  Be sure to disable the regular version.  You can keep it installed, though, in case you want to switch back and forth.
