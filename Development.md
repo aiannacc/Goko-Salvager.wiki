@@ -129,12 +129,16 @@ In the final product, the templates are actually contained in the file `src/ext/
 To avoid duplicating work or stepping on toes, please keep an eye on the [open issues](https://github.com/aiannacc/Goko-Salvager/issues?milestone=none&state=closed) and the [branches](https://github.com/aiannacc/Goko-Salvager/branches) under active development.
 
 We're pretty much following the [Feature Branch
-Workflow](https://www.atlassian.com/git/workflows#!workflow-feature-branch) model. Among other things, this means that the master branch should always be a working, deployable version.  In brief:
+Workflow](https://www.atlassian.com/git/workflows#!workflow-feature-branch) model, but with both a beta and a master branch. Among other things, this means that the master branch should always be a working, deployable version.  In brief:
 
-1. Create a new branch from master
+1. Create a new branch from the "beta" branch
 2. Make and test your changes locally
-3. Create a pull request that merges your branch into master
-4. Ask another collaborator to verify your changes and handle the pull request
+3. Refetch and merge beta back into your new branch, in case there have been other changes
+4. Push your branch to the main repo (if you're not already an official github contributor, just ask aiannacc to make you one).
+5. Use github to create a pull request from your new branch into beta (it should say "This pull request can be automatically merged.")
+6. Assign the pull request to another developer to test and accept.
+
+Merging beta into master and making official releases has been done in a pretty ad-hoc manner so far.  Suggestions for a better process are welcome.
 
 ### Documentation
 
