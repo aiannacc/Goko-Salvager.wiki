@@ -2,10 +2,11 @@ This page has technical instructions for building the extension and making chang
 
 ## Getting Started
 
-The must-have tools are [git](https://help.github.com/articles/set-up-git) and [rake](http://rake.rubyforge.org/).  Install them and run the following commands:
+The must-have tools are [git](https://help.github.com/articles/set-up-git), [rake](http://rake.rubyforge.org/), [node/npm](http://nodejs.org/), and [grunt-cli](http://gruntjs.com/getting-started#installing-the-cli).  Install them and run the following commands:
 ```
 git clone http://github.com/aiannacc/Goko-Salvager
 cd Goko-Salvager/
+npm install
 rake chrome:build
 ```
 This will download the extension source code and build it into an "unpacked" Chrome extension.  To use it:
