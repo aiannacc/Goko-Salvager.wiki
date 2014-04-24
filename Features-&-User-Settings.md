@@ -1,4 +1,4 @@
-*Note: Some of these features are currently only available in the beta version (v2.5)*
+*Note: Some of these features are currently only available in the beta version (v2.5+)*
 
 ## Lobby Settings
 
@@ -21,6 +21,10 @@ Use your game title to specify what type of opponent you're looking for.  Player
 **By Player Name:** Include Only the named player can join your game.  The spelling include any spaces and punctuation, but is not case-sensitive.
 
 *Example: "Tim's Game - for joem"*
+
+**By Isotropish Level:** Beta users can also specify rating ranges using [Isotropish rating levels](http://www.isotropish.com).  The syntax is the same but must be preceded by a capital "L".
+
+*Example: "All cards - L30-40"
 
 ### Quick Game:
 
