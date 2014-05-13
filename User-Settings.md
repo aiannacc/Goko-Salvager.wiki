@@ -1,0 +1,1 @@
+Moved to new wiki page: [Features & User Settings](../wiki/Features-&-User-Settings)
