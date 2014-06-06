@@ -1,10 +1,10 @@
 ### Help
 
-If you need help using Salvager, either post to the [support thread](http://forum.dominionstrategy.com/index.php?topic=8163.msg367784) or email andrew.iannaccone@gmail.com.
+If you need help using Salvager, either post to the [support thread](http://forum.dominionstrategy.com/index.php?topic=8163) or email andrew.iannaccone@gmail.com.
 
 ### Reporting Bugs
 
-If you experience an error, please report it as a new Github issue or in the [support thread](http://forum.dominionstrategy.com/index.php?topic=8163.msg367784#new).  Please include:
+If you experience an error, please report it as a new Github issue or in the [support thread](http://forum.dominionstrategy.com/index.php?topic=8163).  Please include:
 * Your Salvager version number
 * Your Javascript log
 * A screenshot, if appropriate
