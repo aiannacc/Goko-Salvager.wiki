@@ -5,11 +5,13 @@ Discuss or request help at the [Dominion Strategy forum](http://forum.dominionst
 
 Installation
 ------------
+Note: Google and Mozilla have deliberately complicated the procedures for installing extensions from third-party websites.  If you do a manual install, follow the instructions below precisely or else Chrome/Firefox will give you confusing errors.  If you left-click the .crx link in Chrome, for example, you'll get the "Aw, Snap" error.
+
 * Chrome
   * From the [Google Chrome Web Store](https://chrome.google.com/webstore/detail/goko-dominion-salvager/kaignighoceeemhinbbophdeogpnedjn?hl=en-US) (recommended)
-  * Manual install: [download the .crx file](https://www.gokosalvager.com:8888/chrome-latest-gokosalvager.crx), then open Chrome's Extension settings (chrome://extensions) and drag the .crx file onto the page
-* Firefox manual install: [download the .xpi file](https://www.gokosalvager.com:8888/firefox-latest-gokosalvager.xpi).  Just click the link to install, probably.  Depending on your Firefox settings, you may need to save the file and then install it manually from the Add-ons dialog, using "Install Add-ons from file."
-* Safari manual install:[download the .safariextz file](https://www.gokosalvager.com:8888/safari-latest-gokosalvager.safariextz), then double-click on it to add it to Safari.
+  * Manual install: Right-click and Save [the .crx file](https://www.gokosalvager.com:8888/chrome-latest-gokosalvager.crx).  Then open Chrome's Extension settings (chrome://extensions) and *drag* the .crx file's icon onto the extensions page.
+* Firefox manual install: Right-click and Save [the .xpi file](https://www.gokosalvager.com:8888/firefox-latest-gokosalvager.xpi).  Open the Firefox Add-ons menu and click "Install Add-ons from file."
+* Safari manual install: Right-click and Save [the .safariextz file](https://www.gokosalvager.com:8888/safari-latest-gokosalvager.safariextz), then double-click on it to add it to Safari.
 
 [Beta versions](../wiki/Beta-Testers) are also available.  Install to get early access to features still in development, in addition to the regular updates.
 
