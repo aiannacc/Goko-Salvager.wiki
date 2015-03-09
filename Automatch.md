@@ -20,7 +20,7 @@ Your table will be created like normal, but Salvager will also tell the Automatc
 
 **Option 2: Use the Automatch button**
 
-Click the "[Automatch: Idle](Automatch#server-status)" button that appears to the right of the "Quick Game" button.
+Click the "Automatch: Idle" button that appears to the right of the "Quick Game" button.
 
 <img src="http://i.imgur.com/xUlN93y.jpg" width="600">
 
