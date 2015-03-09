@@ -14,7 +14,15 @@ Automatch is part of Salvager, the browser extension for Goko Online Dominion.
 
 ### 1. Submit an automatch request
 
-**Option 1: Use the Automatch dialog**
+**Option 1: Use Goko's Create Table dialog**
+
+When you create or edit a table, check the "Use Automatch" box at the top left:
+
+![Automatch button in Create/Edit table dialog](http://i.imgur.com/2uEKmob.png)
+
+Goko will create your table as normal, but Automatch will simultaneously submit a request for the same type of game as the one you've created. So if you had created the game shown in the screenshot above, then Automatch would submit a request for a casual-mode game with one opponent whose rating is at least 4000.
+
+**Option 2: Use the Automatch button**
 
 Activate Automatch by clicking the "[Automatch: Idle](Automatch#server-status)" button that appears to the right of the "Create Game" button in the multiplayer lobby.
 
@@ -24,17 +32,9 @@ This tells the Automatch server that you're available for a game.  If a compatib
 
 While Automatch is running, you can continue looking for a game on your own.  Creating a table manually won't affect Automatch, nor will changing lobbies or switching to a different browser tab.  To cancel your Automatch request, click the Automatch button again.  It will also be automatically canceled if you start a game manually or leave the multiplayer interface entirely.
 
-By default, Automatch looks for a 1-on-1 Pro game against an opponent within 1000 points of your rating.  You can modify this under User Settings on the login page:
+By default, clicking the Automatch button looks for a 1-on-1 Pro game against an opponent within 1000 points of your rating.  You can modify this under User Settings on the login page:
 
 ![automatch-button.png](http://i.imgur.com/lgjxGTt.jpg)
-
-**Option 2: Use Goko's Create Table dialog**
-
-When you create or edit a table, check the "Use Automatch" box at the top left:
-
-![Automatch button in Create/Edit table dialog](http://i.imgur.com/2uEKmob.png)
-
-Goko will create your table as normal, but Automatch will simultaneously submit a request for the same type of game as the one you've created. So if you had created the game shown in the screenshot above, then Automatch would submit a request for a casual-mode game with one opponent whose rating is at least 4000. If you're using casual- or unrated-mode, then the Automatch game will also have the same kingdom and shelters/colony settings as the game you created.
 
 ### 2. Wait for a match
 
