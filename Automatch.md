@@ -1,63 +1,55 @@
 ## Why Automatch?
 
-Goko Online Dominion is implemented with dozens of different lobbies. Players in one lobby cannot see games or players in other lobbies. To make matters worse, every lobby is capped at 50 players and those who are in active games count towards that cap. So Goko's 200-300 users are typically divided between 4-6 lobbies, each of which is "full" but has only a few people who are actively looking for games. The dozen or so players who are actively looking for a game often simply can't find one another.
+Online Dominion is implemented with dozens of different lobbies.  Players in one lobby cannot see open games in other lobbies, and can't tell how many of the players in their own lobby are already playing.  Each lobby is capped at 50 players and those who are in active games count towards that cap.
 
-This can make finding a game a _very_ frustrating experience. Automatch addresses this frustration by using a third-party server to match compatible players without regard to what lobby they're in.
+So often you see 300 players divided between 6 lobbies, each of which is "full" but has only a few people who are available to play.  Those available players can't see each other's tables and can't switch lobbies to find each other.
 
-## How it works
+Automatch addresses this frustration by using a third-party server to connect compatible opponents from different lobbies.  It can match you with anyone else who is running Automatch, even if you're in Courtyard and they're in Council Room.
 
-Rather than looking for a match within the Goko lobby system, users tell the (non-Goko) Automatch server what type of game and opponent they are looking for. When two or more players submit compatible requests, the server notifies them of the match. If the players accept the match, they are automatically taken to the same lobby and seated at a new table.
+## How to use it:
 
-## How to use it
+#### 1. Activate Automatch
 
-Automatch is part of Salvager, the browser extension for Goko Online Dominion.
+**Option 1: Use the Create Table dialog**
 
-### 1. Submit an automatch request
+When you create a new table, check the "Use Automatch" box at the top left:
 
-**Option 1: Use Goko's Create Table dialog**
+<img src="http://i.imgur.com/2uEKmob.png" width="800">
 
-When you create or edit a table, check the "Use Automatch" box at the top left:
-
-![Automatch button in Create/Edit table dialog](http://i.imgur.com/2uEKmob.png)
-
-Goko will create your table as normal, but Automatch will simultaneously submit a request for the same type of game as the one you've created. So if you had created the game shown in the screenshot above, then Automatch would submit a request for a casual-mode game with one opponent whose rating is at least 4000.
+Your table will be created like normal, but Salvager will also tell the Automatch server that you're looking for a game.  The Automatch server respects your table's settings and any requirements in your title, so in the example above, the server will look for an opponent rated 4000 or higher who wants to play a 1-on-1 casual-mode game.
 
 **Option 2: Use the Automatch button**
 
-Activate Automatch by clicking the "[Automatch: Idle](Automatch#server-status)" button that appears to the right of the "Create Game" button in the multiplayer lobby.
+Click the "[Automatch: Idle](Automatch#server-status)" button that appears to the right of the "Quick Game" button.
 
-![automatch-button.png](http://i.imgur.com/xUlN93y.jpg)
+<img src="http://i.imgur.com/xUlN93y.jpg" width="600">
 
-This tells the Automatch server that you're available for a game.  If a compatible opponent is already available in a different lobby, Automatch will notify you immediately.  Otherwise, Automatch will quietly wait in the background for an opponent to become available.
+This also tells the Automatch server that you're looking for a game, but gets the game settings and requirements from your User Settings.  The default is to look for a 1-on-1 Pro game with an opponent whose Pro rating is within 1500 points of yours.  You can change that by clicking User Settings on the login screen, in the Automatch Tab:
 
-While Automatch is running, you can continue looking for a game on your own.  Creating a table manually won't affect Automatch, nor will changing lobbies or switching to a different browser tab.  To cancel your Automatch request, click the Automatch button again.  It will also be automatically canceled if you start a game manually or leave the multiplayer interface entirely.
+<img src="http://i.imgur.com/mLMSnfb.jpg" width="600">
 
-By default, clicking the Automatch button looks for a 1-on-1 Pro game against an opponent within 1000 points of your rating.  You can modify this under User Settings on the login page:
+#### 2. Accept the proposed match
 
-![automatch-button.png](http://i.imgur.com/lgjxGTt.jpg)
+If a compatible opponent is already waiting when you activate Automatch, you'll be notified of the match immediately.  If not, it'll quietly wait for one in the background, and you can use the Online Dominion interface like normal until it finds a match.
 
-### 2. Wait for a match
+If you and your opponent both accept the proposed match, you'll seated at a new table in a different lobby.  This happens immediately, even if you were sitting at a different player's table at the time and they were just about to start the game.  Usually this takes only a few seconds.
 
-Regardless of how you've submitted your Automatch request, you're now free to use Goko as usual. You can switch lobbies, create and join games, or leave the tab. When Automatch finds a match for you, it will let you know by playing the "your turn" sound and displaying a popup.
+#### 3. Start the game
 
-If you happen to find a game on your own before Automatch does, no problem. Your automatch request will be automatically canceled as soon as you start your game.
+Check that the table Automatch created looks correct, then click "Play" to start the game like normal.
 
-### 3. Accept or Reject the match
+## Other Info:
 
-Automatch will display a popup with information about your opponent(s) and the proposed game. If you accept the game, you'll both be taken to Outpost and your game will be created for you. The host then clicks "Play" like normal and the game starts.
+### Status button
 
-## Other Info
+If the Automatch button says "Automatch: Idle" in white, it means that you're connected to the Automatch server and it's ready to receive your match request.  That changes to a green "Automatch: Searching" when Automatch its active.
 
-### Server Status
+A red "Automatch: Disconnected" means there's a problem.  Sometimes you can resolve it by reloading the Dominion tab, but usually it means there's a problem with the server.  If that happens, either wait for me to fix it or email me at andrew.iannaccone@gmail.com.
 
-The server reports its status in the Automatch button next to "Create Game" in the lobby menu. It will initially be grayed out "Automatch: Connecting", then a while "Automatch: Idle" when it connects, at which point you're good to go. It turns into a green "Automatch: Seeking" to let you know when it's looking for a match.
+### Fire and forget
 
-If it turns into a red "Automatch: Disconnected", you've lost contact with the Automatch server. If you've simply suffered a brief loss of internet server, just wait a few moments for the automatic reconnection. If it fails to reconnect, then it's possible that the Automatch server is down. You can check its status [here](http://gokologs.drunkensailor.org/static/automatch_testserver.html), as well as see a list of the currently-connected Automatch-capable users and Automatch requests.
+Automatch keeps looking for a match until you leave multiplayer mode or start a game.  It doesn't care if you switch lobbies, leave your original table and join someone else's, or switch to a different tab.  To stop it manually, click the green "Automatch: Searching" button and then click "Stop Looking."
 
-### Known Limitations
+### One request at a time
 
-**One seek per user**
-The server can only handle one automatch request at a time. You can't submit a request for a pro game and then submit a second one for a casual game. If you do, the first request will be canceled. We have no particular plans to change this limitation. Instead, we plan to implement more sophisticated automatch request criteria (e.g. a single request for either a pro-mode or a casual-mode game).
-
-**Multiple login**
-Automatch gets very confused when a player logs in from multiple tabs. This is being addressed in [this GitHub issue](https://github.com/aiannacc/Goko-Salvager/issues/63). For now, it's best to either only log in to one Goko tab if you plan to use automatch, or else make sure that you only submit your automatch requests from the tab you most recently opened.
+The Automatch server only accepts one request per user at a time.  If you submit a second request (e.g. by logging into a second Dominion tab), the first one gets canceled.
