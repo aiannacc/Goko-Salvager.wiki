@@ -10,19 +10,23 @@ Rather than looking for a match within the Goko lobby system, users tell the (no
 
 ## How to use it
 
-Automatch is part of Salvager, tthe browser extension for Goko Online Dominion. You'll need to install version 2.2 or later to use Automatch.
+Automatch is part of Salvager, the browser extension for Goko Online Dominion.
 
 ### 1. Submit an automatch request
 
 **Option 1: Use the Automatch dialog**
 
-!["Automatch: Idle" button](http://i.imgur.com/rKc4m2E.png)
+Activate Automatch by clicking the "[Automatch: Idle](Automatch#server-status)" button that appears to the right of the "Create Game" button in the multiplayer lobby.
 
-Click the "[Automatch: Idle](Automatch#server-status)" button that appears to the right of the "Create Game" button in the lobby. You'll be presented with this dialog:
+![automatch-button.png](http://i.imgur.com/xUlN93y.jpg)
 
-![automatch-screenshot.png](http://i.imgur.com/vqqljDD.png)
+This tells the Automatch server that you're available for a game.  If a compatible opponent is already available in a different lobby, Automatch will notify you immediately.  Otherwise, Automatch will quietly wait in the background for an opponent to become available.
 
-You can specify a number of players, a number of expansion sets, your opponents' rating range, and the rating system for the game. In the screenshot, the player is looking for a pro-mode game with one opponent whose rating is no more than 1000 points away from his own. Any number of card expansion sets is acceptable to him. Note that if you request a game with more expansion sets than you own, then Automatch will have to find you a opponent who owns those sets, which can take longer.
+While Automatch is running, you can continue looking for a game on your own.  Creating a table manually won't affect Automatch, nor will changing lobbies or switching to a different browser tab.  To cancel your Automatch request, click the Automatch button again.  It will also be automatically canceled if you start a game manually or leave the multiplayer interface entirely.
+
+By default, Automatch looks for a 1-on-1 Pro game against an opponent within 1000 points of your rating.  You can modify this under User Settings on the login page:
+
+![automatch-button.png](http://i.imgur.com/lgjxGTt.jpg)
 
 **Option 2: Use Goko's Create Table dialog**
 
