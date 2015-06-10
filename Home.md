@@ -62,3 +62,4 @@ Contributors from the [DominionStrategy forum](http://forum.dominionstrategy.com
 - Zdenek Bouska (yed)
 - Allan Malloy (amalloy)
 - (serakfalcon)
+- (theblankman)
